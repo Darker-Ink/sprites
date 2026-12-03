@@ -51,6 +51,7 @@ Sprite layout
 Misc
       --concurrency <n>        max parallel rasterization     [64]
       --quiet                  suppress per-tile progress
+      --strict                 exit non-zero if any tile is missing
   -h, --help                   show this help
 `;
 
@@ -150,6 +151,7 @@ const main = async (): Promise<void> => {
       "skin-rows": { type: "string" },
       concurrency: { type: "string" },
       quiet: { type: "boolean" },
+      strict: { type: "boolean" },
       help: { type: "boolean", short: "h" },
     },
     allowPositionals: false,
@@ -215,6 +217,9 @@ const main = async (): Promise<void> => {
   const totalMissing = results.reduce((sum, r) => sum + r.missing, 0);
   if (totalMissing > 0 && !config.quiet) {
     console.log(`\ndone with ${totalMissing} missing tiles total`);
+  }
+  if (totalMissing > 0 && values.strict) {
+    throw new Error(`${totalMissing} tiles missing`);
   }
 };
 
