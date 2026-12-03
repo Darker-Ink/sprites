@@ -1,3 +1,4 @@
+import layout from "../data/layout.json" with { type: "json" };
 import { PROVIDERS, type SpriteMeta } from "./types.js";
 
 /**
@@ -13,8 +14,8 @@ import { PROVIDERS, type SpriteMeta } from "./types.js";
  * ```
  */
 export const meta: SpriteMeta = {
-  cell: 80,
-  base: { cols: 42, rows: 39 },
-  skin: { cols: 10, rows: 32 },
+  cell: layout.cell,
+  base: { ...layout.base },
+  skin: { ...layout.skin },
   providers: PROVIDERS,
 };

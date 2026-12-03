@@ -1,4 +1,5 @@
 import { resolve } from "node:path";
+import layout from "../data/layout.json" with { type: "json" };
 import { PROVIDERS, type Config, type Provider } from "./types.ts";
 
 export const defaults = (): Config => ({
@@ -7,9 +8,11 @@ export const defaults = (): Config => ({
   fallbacks: resolve("fallbacks"),
   data: resolve("data/emojis.json"),
   providers: [...PROVIDERS],
-  cell: 80,
-  base: { cols: 42, rows: 39 },
-  skin: { cols: 10, rows: 32 },
+  // Grid layout lives in data/layout.json so lib/meta.ts and the generator
+  // always agree.
+  cell: layout.cell,
+  base: { ...layout.base },
+  skin: { ...layout.skin },
   concurrency: 64,
   crossFallback: ["fluentui-emoji", "noto-emoji"],
   quiet: false,

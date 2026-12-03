@@ -18,6 +18,8 @@ import {
   type Provider,
 } from "./types.ts";
 
+const D = defaults();
+
 const HELP = `\
 sprite generate — emoji sprite-sheet generator
 
@@ -40,11 +42,11 @@ Fallbacks
       --no-cross-fallback      disable cross-provider Twemoji backfill
 
 Sprite layout
-      --cell <px>              cell size                      [80]
-      --base-cols <n>          base grid columns              [42]
-      --base-rows <n>          base grid rows                 [39]
-      --skin-cols <n>          skin-tone grid columns         [10]
-      --skin-rows <n>          skin-tone grid rows            [32]
+      --cell <px>              cell size                      [${D.cell}]
+      --base-cols <n>          base grid columns              [${D.base.cols}]
+      --base-rows <n>          base grid rows                 [${D.base.rows}]
+      --skin-cols <n>          skin-tone grid columns         [${D.skin.cols}]
+      --skin-rows <n>          skin-tone grid rows            [${D.skin.rows}]
 
 Misc
       --concurrency <n>        max parallel rasterization     [64]
@@ -166,6 +168,14 @@ const main = async (): Promise<void> => {
   log(
     `loaded ${data.emojis.length} emoji entries (${data.numNonDiversitySprites} base + ${data.numDiversitySprites} diversity)`,
   );
+
+  const fits = (n: number, g: { cols: number; rows: number }) => n <= g.cols * g.rows;
+  if (!fits(data.numNonDiversitySprites, config.base) || !fits(data.numDiversitySprites, config.skin)) {
+    throw new Error(
+      `sprites don't fit: base ${data.numNonDiversitySprites}/${config.base.cols * config.base.rows}, ` +
+        `skin ${data.numDiversitySprites}/${config.skin.cols * config.skin.rows} — grow data/layout.json`,
+    );
+  }
 
   const providerIndex = new Map<Provider, CodepointMap>();
   await Promise.all(
