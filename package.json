@@ -28,6 +28,7 @@
     "data",
     "sprites",
     "README.md",
+    "CHANGELOG.md",
     "LICENSE"
   ],
   "exports": {
