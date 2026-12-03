@@ -379,6 +379,19 @@
         "sleeping face",
         "ZZZ"
     ],
+    "face_with_bags_under_eyes": [
+        "bags",
+        "bored",
+        "exhausted",
+        "eyes",
+        "face",
+        "face with bags under eyes",
+        "fatigued",
+        "late",
+        "sleepy",
+        "tired",
+        "weary"
+    ],
     "mask": [
         "cold",
         "doctor",
@@ -551,6 +564,15 @@
         "dazed",
         "face",
         "flushed"
+    ],
+    "distorted_face": [
+        "anxiety",
+        "bloated",
+        "distorted face",
+        "panic",
+        "shocked",
+        "surprised",
+        "vulnerable"
     ],
     "pleading_face": [
         "begging",
@@ -986,6 +1008,16 @@
         "comic",
         "mad"
     ],
+    "fight_cloud": [
+        "argument",
+        "brawl",
+        "debate",
+        "disagreement",
+        "fight",
+        "fight cloud",
+        "ruckus",
+        "wrestle"
+    ],
     "boom": [
         "boom",
         "collision",
@@ -1325,6 +1357,11 @@
         "camera",
         "phone",
         "selfie"
+    ],
+    "ballet_dancer": [
+        "ballet",
+        "ballet dancer",
+        "dancer"
     ],
     "muscle": [
         "biceps",
@@ -2345,6 +2382,17 @@
         "monster",
         "troll"
     ],
+    "hairy_creature": [
+        "bigfoot",
+        "cryptid",
+        "forest",
+        "giant",
+        "hairy",
+        "hairy creature",
+        "sasquatch",
+        "woodwose",
+        "yeti"
+    ],
     "person_getting_massage": [
         "face",
         "massage",
@@ -2870,6 +2918,18 @@
         "footprints",
         "print"
     ],
+    "fingerprint": [
+        "clue",
+        "crime",
+        "detective",
+        "fingerprint",
+        "forensics",
+        "identity",
+        "mystery",
+        "print",
+        "safety",
+        "trace"
+    ],
     "monkey_face": [
         "face",
         "monkey"
@@ -3352,6 +3412,12 @@
         "dolphin",
         "flipper"
     ],
+    "orca": [
+        "marine",
+        "ocean",
+        "orca",
+        "whale"
+    ],
     "seal": [
         "sea lion",
         "seal"
@@ -3614,6 +3680,19 @@
         "mushroom",
         "toadstool"
     ],
+    "leafless_tree": [
+        "bare",
+        "barren",
+        "branches",
+        "dead",
+        "drought",
+        "leafless",
+        "leafless tree",
+        "tree",
+        "trunk",
+        "winter",
+        "wood"
+    ],
     "grapes": [
         "fruit",
         "grape",
@@ -3796,6 +3875,18 @@
         "ginger root",
         "root",
         "spice"
+    ],
+    "root_vegetable": [
+        "beet",
+        "food",
+        "garden",
+        "radish",
+        "root",
+        "root vegetable",
+        "salad",
+        "turnip",
+        "vegetable",
+        "vegetarian"
     ],
     "pea_pod": [
         "beans",
@@ -4433,6 +4524,16 @@
     ],
     "mountain": [
         "mountain"
+    ],
+    "landslide": [
+        "avalanche",
+        "danger",
+        "disaster",
+        "earthquake",
+        "landslide",
+        "mountain",
+        "mudslide",
+        "rocks"
     ],
     "volcano": [
         "eruption",
@@ -6433,6 +6534,15 @@
         "music",
         "trumpet"
     ],
+    "trombone": [
+        "brass",
+        "instrument",
+        "jazz",
+        "music",
+        "sad",
+        "slide",
+        "trombone"
+    ],
     "violin": [
         "instrument",
         "music",
@@ -6470,6 +6580,14 @@
         "pipe",
         "recorder",
         "woodwind"
+    ],
+    "harp": [
+        "cupid",
+        "harp",
+        "instrument",
+        "love",
+        "music",
+        "orchestra"
     ],
     "mobile_phone": [
         "cell",
@@ -6743,6 +6861,18 @@
         "dollar",
         "money",
         "moneybag"
+    ],
+    "treasure_chest": [
+        "gem",
+        "gold",
+        "jewels",
+        "loot",
+        "money",
+        "prize",
+        "silver",
+        "treasure chest",
+        "valuables",
+        "wealth"
     ],
     "coin": [
         "coin",
@@ -7213,6 +7343,17 @@
         "ladder",
         "rung",
         "step"
+    ],
+    "shovel": [
+        "bury",
+        "dig",
+        "garden",
+        "hole",
+        "plant",
+        "scoop",
+        "shovel",
+        "snow",
+        "spade"
     ],
     "alembic": [
         "alembic",
@@ -8319,6 +8460,17 @@
         "TM",
         "trade mark",
         "trademark"
+    ],
+    "splatter": [
+        "drip",
+        "holi",
+        "ink",
+        "liquid",
+        "mess",
+        "paint",
+        "spill",
+        "splatter",
+        "stain"
     ],
     "capital_abcd": [
         "ABCD",

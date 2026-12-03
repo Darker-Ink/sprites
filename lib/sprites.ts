@@ -117,9 +117,10 @@ const ensureParentLookup = (): Map<Emoji, Emoji> => {
  * offset to render it.
  *
  * Returns `null` for entries that aren't laid out on the sheets — in
- * particular multi-person multi-skin combinations
- * (`hasMultiDiversity` / `hasMultiDiversityParent`), and any emoji
- * missing a `spriteIndex`.
+ * particular the skin-toned variants of multi-person emoji
+ * (`hasMultiDiversityParent`, e.g. 🧑🏻‍🤝‍🧑🏼), and any emoji missing a
+ * `spriteIndex`. The multi-person parents themselves (`hasMultiDiversity`,
+ * e.g. 🧑‍🤝‍🧑) are on the base sheet.
  *
  * @param emoji - The emoji to position
  * @returns The tile location, or `null` if the emoji isn't on a sheet
@@ -140,7 +141,7 @@ const ensureParentLookup = (): Map<Emoji, Emoji> => {
  * ```
  */
 export const tilePosition = (emoji: Emoji): TilePosition | null => {
-  if (emoji.hasMultiDiversity || emoji.hasMultiDiversityParent) {
+  if (emoji.hasMultiDiversityParent) {
     return null;
   }
 

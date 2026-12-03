@@ -4,7 +4,7 @@ import emoticonsRaw from "../data/emoticon_mappings.json" with { type: "json" };
 import type { EmojisJson, EmoticonMap, SecondaryMap } from "./types.js";
 
 /**
- * The full curated emoji catalog. Roughly 3,800 entries including ~1,900
+ * The full curated emoji catalog. Roughly 4,000 entries including ~1,950
  * primary emoji and their skin-tone variants.
  *
  * Diversity children live alongside their parents in `emojis.emojis` and
