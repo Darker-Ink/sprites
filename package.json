@@ -128,6 +128,7 @@
   },
   "scripts": {
     "generate": "bun src/cli.ts",
+    "extract-font": "python3 scripts/extract-font-svgs.py",
     "build": "rm -rf dist && tsc -p tsconfig.build.json",
     "prepublishOnly": "bun run build"
   },

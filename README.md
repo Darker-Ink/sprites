@@ -149,6 +149,20 @@ bun generate --help
 
 A handful of emoji aren't natively shipped by Fluent UI or Noto (mostly flags, and regional letters and a few state-flag combos). For those, an SVG dropped into `fallbacks/<provider>/` will be picked up before falling through to Twemoji as a final source — keeping the grid complete across all three sets.
 
+### Extracting SVGs from an emoji font
+
+The fluentui-emoji repo lags behind what Windows ships (no art past Emoji 15.1, and no couples or families). `scripts/extract-font-svgs.py` pulls colour SVGs straight out of a COLR font such as Windows' Segoe UI Emoji (`C:\Windows\Fonts\seguiemj.ttf`). It's a vector-to-vector conversion (outlines plus gradient fills), with HarfBuzz shaping so ZWJ sequences, skin tones and multi-glyph families come out as one image. Files are named like `fallbacks/` expects, so they can be copied straight in.
+
+```bash
+python3 -m venv .venv
+.venv/bin/pip install -r scripts/requirements.txt
+.venv/bin/python scripts/extract-font-svgs.py seguiemj.ttf -o font-svgs          # every emoji in data/emojis.json
+.venv/bin/python scripts/extract-font-svgs.py seguiemj.ttf -o font-svgs --all    # + every other colour glyph
+.venv/bin/python scripts/extract-font-svgs.py seguiemj.ttf -o font-svgs --seq 🫪 --seq 1f9d1-200d-1fa70
+```
+
+The Fluent UI tiles for Emoji 16.0/17.0 and for couples and families in `fallbacks/fluentui-emoji/` were extracted this way from Segoe UI Emoji 1.70. Note that Windows fonts aren't MIT licensed like the fluentui-emoji repo.
+
 ## Data
 
 The metadata in `data/` is scraped from public web sources. It's bundled here for convenience; the upstream emoji art remains the canonical source for the actual graphics.
