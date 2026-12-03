@@ -7,7 +7,9 @@
 // If anything changed it updates data + sprites, pins vendors, bumps the
 // version (minor: new emoji, patch: art only) and writes a CHANGELOG entry.
 //
-// usage: bun scripts/update/run.ts [--dry-run] [--cache DIR] [--font FILE] [--skip-font]
+// --force regenerates and releases (patch) even when nothing changed.
+//
+// usage: bun scripts/update/run.ts [--dry-run] [--force] [--cache DIR] [--font FILE] [--skip-font]
 import { $ } from "bun";
 import { existsSync } from "node:fs";
 import { appendFile, copyFile, mkdir, readFile, rm, writeFile } from "node:fs/promises";
@@ -26,6 +28,7 @@ const { values: opts } = parseArgs({
   args: Bun.argv.slice(2),
   options: {
     "dry-run": { type: "boolean" },
+    force: { type: "boolean" },
     cache: { type: "string", default: path(".update-cache") },
     font: { type: "string" },
     "skip-font": { type: "boolean" },
@@ -148,7 +151,8 @@ log(`  Fluent UI fallbacks: ${fontChanged.length} new/updated from the font, ${s
 // ---- anything to do? ---------------------------------------------------------------
 const vendorChanged = vchanges.filter(v => v.changed.length);
 const newEmoji = fresh.added.length + fresh.converted.length > 0;
-const changed = vendorChanged.length > 0 || newEmoji || fontChanged.length > 0 || superseded.length > 0;
+const detected = vendorChanged.length > 0 || newEmoji || fontChanged.length > 0 || superseded.length > 0;
+const changed = detected || !!opts.force;
 
 const output = async (vals: Record<string, string>) => {
   const file = process.env.GITHUB_OUTPUT;
@@ -190,13 +194,14 @@ const art = [
   ...(superseded.length ? [`- Fluent UI: ${superseded.length} emoji now use Microsoft's published art instead of the Windows font`] : []),
 ];
 if (art.length) notes.push("### Art updates", "", ...art, "");
+if (!detected) notes.push("### Maintenance", "", "- Sprites regenerated from the current sources (forced run)", "");
 if (fresh.waiting.length) {
   notes.push("### Waiting for art", "", `From Unicode Emoji ${fresh.standard}, added once every provider has art: ${list(fresh.waiting.map(w => w.surrogates))}`, "");
 }
 const section = `## ${version} (${today})\n\n${notes.join("\n").trim()}\n`;
 const title = newEmoji
   ? `feat: add ${fresh.added.length} new emoji` + (fresh.converted.length ? `, ${fresh.converted.length} gain skin tones` : "")
-  : "chore: update emoji art";
+  : detected ? "chore: update emoji art" : "chore: regenerate sprites";
 
 log(`\n${section}`);
 const notesFile = join(cache, "release-notes.md");
