@@ -1,6 +1,6 @@
 # emoji-sprites
 
-Pre-rendered emoji sprite sheets for [Fluent UI Emoji](https://github.com/microsoft/fluentui-emoji), [Noto Emoji](https://github.com/googlefonts/noto-emoji), and [Twemoji](https://github.com/jdecked/twemoji), plus typed emoji data and small lookup helpers. The set is curated (defined in [`data/emojis.json`](./data/emojis.json)); Twemoji backfills gaps (mostly flags) where Fluent UI and Noto don't ship coverage.
+Pre-rendered emoji sprite sheets for [Fluent UI Emoji](https://github.com/microsoft/fluentui-emoji), [Noto Emoji](https://github.com/googlefonts/noto-emoji), and [Twemoji](https://github.com/jdecked/twemoji), plus typed emoji data and small lookup helpers. The set is curated (defined in [`data/emojis.json`](./data/emojis.json)); Twemoji backfills gaps (mostly flags) where Fluent UI and Noto don't ship coverage — including everything from Emoji 16.0 onward for Fluent UI, which hasn't published art past Emoji 15.1.
 
 ## Install
 
@@ -111,7 +111,7 @@ import emoticons  from "emoji-sprites/data/emoticons.json"  with { type: "json" 
 
 ## Sprite layout
 
-Each provider ships a base sheet (42 × 39 grid) and six skin-tone sheets (10 × 31 each), all at an 80×80 cell size. Every sheet is emitted as both `.png` (lossless, broadly compatible) and `.webp` (lossless, ~30–50 % smaller):
+Each provider ships a base sheet (42 × 39 grid) and six skin-tone sheets (10 × 32 each), all at an 80×80 cell size. Every sheet is emitted as both `.png` (lossless, broadly compatible) and `.webp` (lossless, ~30–50 % smaller):
 
 | Sheet      | File                              | Tone               |
 | ---------- | --------------------------------- | ------------------ |
@@ -129,7 +129,7 @@ Constants are exposed on `meta`:
 meta // {
 //   cell: 80,
 //   base: { cols: 42, rows: 39 },
-//   skin: { cols: 10, rows: 31 },
+//   skin: { cols: 10, rows: 32 },
 //   providers: ["twemoji", "fluentui-emoji", "noto-emoji"],
 // }
 ```

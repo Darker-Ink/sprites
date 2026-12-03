@@ -9,7 +9,7 @@ export const defaults = (): Config => ({
   providers: [...PROVIDERS],
   cell: 80,
   base: { cols: 42, rows: 39 },
-  skin: { cols: 10, rows: 31 },
+  skin: { cols: 10, rows: 32 },
   concurrency: 64,
   crossFallback: ["fluentui-emoji", "noto-emoji"],
   quiet: false,

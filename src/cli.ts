@@ -44,7 +44,7 @@ Sprite layout
       --base-cols <n>          base grid columns              [42]
       --base-rows <n>          base grid rows                 [39]
       --skin-cols <n>          skin-tone grid columns         [10]
-      --skin-rows <n>          skin-tone grid rows            [31]
+      --skin-rows <n>          skin-tone grid rows            [32]
 
 Misc
       --concurrency <n>        max parallel rasterization     [64]

@@ -15,6 +15,6 @@ import { PROVIDERS, type SpriteMeta } from "./types.js";
 export const meta: SpriteMeta = {
   cell: 80,
   base: { cols: 42, rows: 39 },
-  skin: { cols: 10, rows: 31 },
+  skin: { cols: 10, rows: 32 },
   providers: PROVIDERS,
 };

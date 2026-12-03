@@ -35,7 +35,7 @@ export type ToneCode = (typeof TONE_CODES)[number];
  * Identifier for a sprite sheet within a provider's folder.
  *
  * - `"base"` — non-skinned emoji (42 × 39 grid)
- * - `"skin/1"` … `"skin/6"` — skin-tone variants (10 × 31 grid each),
+ * - `"skin/1"` … `"skin/6"` — skin-tone variants (10 × 32 grid each),
  *   tones 1 → 6 = default, light, medium-light, medium, medium-dark, dark
  */
 export type SpriteSheet =
