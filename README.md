@@ -163,6 +163,26 @@ python3 -m venv .venv
 
 The Fluent UI tiles for Emoji 16.0/17.0 and for couples and families in `fallbacks/fluentui-emoji/` were extracted this way from Segoe UI Emoji 1.70. Note that Windows fonts aren't MIT licensed like the fluentui-emoji repo.
 
+## Releases and automatic updates
+
+Versions follow semver (see [`CHANGELOG.md`](./CHANGELOG.md)): **minor** releases add emoji, **patch** releases update art, **major** releases break the API.
+
+On the 1st of each month the [update workflow](./.github/workflows/update.yml) runs [`scripts/update/run.ts`](./scripts/update/run.ts), which checks:
+
+1. **Vendor repos**: did Twemoji, Noto or Fluent UI change the art of any emoji we draw?
+2. **Unicode**: are there emoji in the latest standard that every provider can now draw? (Emoji waiting on art are retried each month.)
+3. **Windows**: is there a newer Segoe UI Emoji in the latest Windows 11 Insider build (fetched via the UUP dump API from Microsoft's servers)? Fluent UI tiles that Microsoft hasn't published in its repo are re-extracted from it; hand-made fallbacks are never touched.
+
+Art-only updates are committed and released as a patch automatically. New emoji open a pull request instead; merging it releases a minor version. The workflow can also be started by hand from the Actions tab, with **force** (regenerate and release even if nothing changed) and **dry-run** options.
+
+Any change to `version` in `package.json` on `master` is tagged, released on GitHub and published to npm by [`release.yml`](./.github/workflows/release.yml) and [`publish.yml`](./.github/workflows/publish.yml) (npm trusted publishing, no token).
+
+To run the update locally (needs `wimlib-imagex` and the Python packages in `scripts/requirements.txt`):
+
+```bash
+bun scripts/update/run.ts --dry-run
+```
+
 ## Data
 
 The metadata in `data/` is scraped from public web sources. It's bundled here for convenience; the upstream emoji art remains the canonical source for the actual graphics.

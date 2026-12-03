@@ -1,0 +1,46 @@
+name: Release
+
+# Whenever package.json's version changes on the default branch, tag it,
+# create a GitHub release from its CHANGELOG section and publish to npm.
+
+on:
+  push:
+    branches: [master]
+    paths: [package.json]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write # to start the publish workflow
+
+concurrency:
+  group: release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+
+      - name: Create release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          version=$(node -p "require('./package.json').version")
+          tag="v$version"
+          if gh release view "$tag" >/dev/null 2>&1; then
+            echo "$tag is already released"
+            exit 0
+          fi
+
+          # This version's CHANGELOG section, without its heading.
+          awk -v v="$version" '
+            $0 ~ "^## " { if (found) exit; if (index($0, "## " v " ") == 1 || $0 == "## " v) { found = 1; next } }
+            found { print }
+          ' CHANGELOG.md > "$RUNNER_TEMP/notes.md"
+          [ -s "$RUNNER_TEMP/notes.md" ] || echo "Release $tag" > "$RUNNER_TEMP/notes.md"
+
+          gh release create "$tag" --target "$GITHUB_SHA" --title "$tag" --notes-file "$RUNNER_TEMP/notes.md"
+          # Releases made with GITHUB_TOKEN don't trigger other workflows; start the publish directly.
+          gh workflow run publish.yml --ref "${GITHUB_REF_NAME}" -f tag="$tag"
