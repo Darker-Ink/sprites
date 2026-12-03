@@ -1,6 +1,6 @@
 # emoji-sprites
 
-Pre-rendered emoji sprite sheets for [Fluent UI Emoji](https://github.com/microsoft/fluentui-emoji), [Noto Emoji](https://github.com/googlefonts/noto-emoji), and [Twemoji](https://github.com/jdecked/twemoji), plus typed emoji data and small lookup helpers. The set is curated (defined in [`data/emojis.json`](./data/emojis.json)); Twemoji backfills gaps (mostly flags) where Fluent UI and Noto don't ship coverage — including everything from Emoji 16.0 onward for Fluent UI, which hasn't published art past Emoji 15.1.
+Pre-rendered emoji sprite sheets for [Fluent UI Emoji](https://github.com/microsoft/fluentui-emoji), [Noto Emoji](https://github.com/googlefonts/noto-emoji), and [Twemoji](https://github.com/jdecked/twemoji), plus typed emoji data and small lookup helpers. The set is curated (defined in [`data/emojis.json`](./data/emojis.json)); Twemoji backfills gaps (mostly flags) where Fluent UI and Noto don't ship coverage.
 
 ## Install
 
