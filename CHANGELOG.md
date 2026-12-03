@@ -2,6 +2,14 @@
 
 Versions follow [semver](https://semver.org): **minor** releases add emoji (new Unicode standards, new skin tones), **patch** releases update art (a vendor redraws emoji we use, or newer Fluent UI art from Windows), and **major** releases are breaking API changes. Tile positions can move in any release, so always use `tilePosition()` / `meta` from the same version as the sprites.
 
+## 1.0.1 (2026-12-03)
+
+### Changes
+
+- `CHANGELOG.md` is now included in the package
+- Sprite grid sizes now come from `data/layout.json`, shared by `meta` and the generator
+- Fluent UI fallbacks for mixed skin-tone couples and the skin-tone swatches updated to the current Windows art (not drawn on the sheets, so the sprites are unchanged)
+
 ## 1.0.0 (2026-12-03)
 
 ### New emoji
