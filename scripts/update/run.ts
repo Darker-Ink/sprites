@@ -173,7 +173,7 @@ const NAMES: Record<Provider, string> = { twemoji: "Twemoji", "fluentui-emoji": 
 
 const notes: string[] = [];
 if (fresh.added.length) {
-  notes.push(`### New emoji (Unicode Emoji ${fresh.standard})`, "");
+  notes.push("### New emoji", "");
   for (const a of fresh.added) {
     notes.push(`- ${a.surrogates} \`${a.name}\`${a.tones ? ` with ${a.tones} skin-tone variants` : ""} (Emoji ${a.version})`);
   }
@@ -191,11 +191,11 @@ const art = [
 ];
 if (art.length) notes.push("### Art updates", "", ...art, "");
 if (fresh.waiting.length) {
-  notes.push("### Waiting for art", "", `Not added until every provider has art: ${list(fresh.waiting.map(w => w.surrogates))}`, "");
+  notes.push("### Waiting for art", "", `From Unicode Emoji ${fresh.standard}, added once every provider has art: ${list(fresh.waiting.map(w => w.surrogates))}`, "");
 }
 const section = `## ${version} (${today})\n\n${notes.join("\n").trim()}\n`;
 const title = newEmoji
-  ? `feat: emoji ${fresh.standard}, ${fresh.added.length} new`
+  ? `feat: add ${fresh.added.length} new emoji` + (fresh.converted.length ? `, ${fresh.converted.length} gain skin tones` : "")
   : "chore: update emoji art";
 
 log(`\n${section}`);
