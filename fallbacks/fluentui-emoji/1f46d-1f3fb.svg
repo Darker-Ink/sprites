@@ -1,227 +1,965 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 24.0.3, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 128 128" style="enable-background:new 0 0 128 128;" xml:space="preserve">
-<g id="couple_x5F_holding_x5F_hands_x5F_wmn_x5F_right">
-	<g id="pants_3_">
-		<g id="pants">
-			<path style="fill:#7C7C7C;" d="M105.56,74.61v48.08h-5.65l-7.87-38.21c-0.04-0.24-0.24-0.41-0.46-0.41s-0.42,0.17-0.46,0.41
-				l-7.87,38.21h-5.65V74.61H105.56z"/>
-		</g>
-	</g>
-	<g id="shoes_1_">
-		<path style="fill:#424242;" d="M102.61,124h4.45c0.82-0.02,1.41-0.96,1.17-1.78c-0.74-2.5-2.99-4.32-5.62-4.32
-			c-2.68,0-4.96,1.9-5.66,4.46c-0.22,0.82,0.39,1.63,1.21,1.63C98.16,124,102.61,124,102.61,124z"/>
-		<path style="fill:#424242;" d="M80.56,124h-4.45c-0.82-0.02-1.41-0.96-1.17-1.78c0.74-2.5,2.99-4.32,5.62-4.32
-			c2.68,0,4.96,1.9,5.66,4.46c0.22,0.82-0.39,1.63-1.21,1.63C85.01,124,80.56,124,80.56,124z"/>
-	</g>
-	<g id="arm_x5F_left_3_">
-		<g id="arm_x5F_left_x5F_fill">
-			
-				<linearGradient id="SVGID_1_" gradientUnits="userSpaceOnUse" x1="48.3728" y1="71.2562" x2="65.0297" y2="49.2226" gradientTransform="matrix(-0.9876 0.1567 -0.1567 -0.9876 135.9082 118.1856)">
-				<stop  offset="0" style="stop-color:#FFD29C"/>
-				<stop  offset="0.4049" style="stop-color:#F9DDBD"/>
-			</linearGradient>
-			<path style="fill:url(#SVGID_1_);" d="M71.96,53c0,0-3.53,11.93-5,15.33l-4.39,11.02c-0.7,1.55-0.08,3.58,1.39,4.43l0,0
-				c1.69,0.97,4.14,0.24,4.95-1.53l12.54-26.41l-1.01-3.46L71.96,53z"/>
-		</g>
-	</g>
-	<g id="arm_x5F_right">
-		<g id="arm_x5F_right_x5F_fill">
-			
-				<linearGradient id="SVGID_2_" gradientUnits="userSpaceOnUse" x1="23.7347" y1="74.508" x2="4.2757" y2="41.4066" gradientTransform="matrix(-1 0 0 -1 127.4631 128)">
-				<stop  offset="0" style="stop-color:#FFD29C"/>
-				<stop  offset="0.3992" style="stop-color:#F9DDBD"/>
-			</linearGradient>
-			<path style="fill:url(#SVGID_2_);" d="M100.1,54.1l9.7-0.6c0,0,4.5,10,6,13.33c0,0,4.24,6.32,6.17,9.17
-				c1.88,1.92,2.36,2.62,3.04,5.19c0.75,2.83,0.4,4.38,0.04,5.06c-0.35,0.69-2.25,2.46-3.42,1.38c-1.24-1.15-1.15-5.22-2.31-4.94
-				c-0.6,0.15,0.16,1.36,0.23,2.56c0.07,1.2-0.85,1.41-1.5,1.08c-0.33-0.17-1.85-2.71-1.85-2.71l-0.65-4.21l-15.13-21.23L100.1,54.1
-				z"/>
-		</g>
-	</g>
-	<path id="hair_4_" style="fill:#312D2D;" d="M91.79,4.01c-18.18,0-18.04,16.81-18.04,17.08c0,10.89,0.83,26.27,5.19,32.32
-		c1.73,2.4,5.07,2.53,5.07,2.53l7.52-0.01l7.52,0.01c0,0,3.34-0.13,5.07-2.53c4.36-6.05,5.19-21.43,5.19-32.32
-		C109.32,20.82,109.97,4.01,91.79,4.01z"/>
-	
-		<radialGradient id="hair_x5F_highlights_5_" cx="91.5413" cy="99.3574" r="21.072" gradientTransform="matrix(1 0 0 -1.1901 0 146.8868)" gradientUnits="userSpaceOnUse">
-		<stop  offset="0.7936" style="stop-color:#454140;stop-opacity:0"/>
-		<stop  offset="1" style="stop-color:#454140"/>
-	</radialGradient>
-	<path id="hair_x5F_highlights_1_" style="fill:url(#hair_x5F_highlights_5_);" d="M91.79,4.01c-18.18,0-18.04,16.81-18.04,17.08
-		c0,10.89,0.83,26.27,5.19,32.32c1.73,2.4,5.07,2.53,5.07,2.53l7.52-0.01l7.52,0.01c0,0,3.34-0.13,5.07-2.53
-		c4.36-6.05,5.19-21.43,5.19-32.32C109.32,20.82,109.97,4.01,91.79,4.01z"/>
-	<g id="shirt">
-		<g id="shirt_x5F_fill">
-			
-				<linearGradient id="SVGID_3_" gradientUnits="userSpaceOnUse" x1="35.9171" y1="84.1861" x2="35.9171" y2="50" gradientTransform="matrix(-1 0 0 -1 127.4631 128)">
-				<stop  offset="0" style="stop-color:#AA00FF"/>
-				<stop  offset="0.4193" style="stop-color:#A100F2"/>
-				<stop  offset="1" style="stop-color:#9000D9"/>
-			</linearGradient>
-			<path style="fill:url(#SVGID_3_);" d="M80.94,44.87c2.42-0.64,6.65-1.06,10.65-1.06c4-0.01,8.19,0.42,10.61,1.06
-				c7.55,2.01,9.42,5.56,11.67,11.65l-8.28,3.2V78h-28V59.72l-8.37-3.2C71.47,50.43,73.39,46.88,80.94,44.87z"/>
-		</g>
-	</g>
-	<path id="neck" style="fill:#EDC391;" d="M91.54,40.72h-5v5.3c0,2.4,2.04,4.34,4.54,4.34H92c2.51,0,4.54-1.94,4.54-4.34v-5.3H91.54
-		z"/>
-	<g id="head_1_">
-		<path id="head_x5F_fill" style="fill:#F9DDBD;" d="M91.57,8.39L91.57,8.39L91.57,8.39c7.63,0,14.69,5.67,14.69,17.7
-			c0,9.66-5.98,15.38-11.19,17.22c-1.24,0.44-2.44,0.66-3.5,0.66c-1.06,0-2.25-0.22-3.48-0.65c-5.21-1.83-11.21-7.55-11.21-17.23
-			C76.88,14.06,83.94,8.39,91.57,8.39z"/>
-	</g>
-	<path id="mouth" style="fill:#444444;" d="M87.85,35.99c1.4,0.83,5.97,0.83,7.37,0c0.8-0.48,1.62,0.25,1.29,0.98
-		c-0.33,0.72-2.82,2.38-4.98,2.38c-2.16,0-4.62-1.66-4.95-2.38C86.24,36.24,87.05,35.51,87.85,35.99z"/>
-	<path id="nose" style="fill:#DBA689;" d="M89.85,32.4c0.05-0.02,0.09-0.03,0.14-0.04h3.1c0.05,0.01,0.1,0.02,0.14,0.04
-		c0.28,0.11,0.44,0.4,0.3,0.72c-0.13,0.31-0.75,1.18-1.99,1.18c-1.24,0-1.86-0.87-1.99-1.18C89.41,32.81,89.57,32.52,89.85,32.4z"/>
-	<g id="eyes_1_">
-		<ellipse style="fill:#312D2D;" cx="98.75" cy="28.33" rx="2.16" ry="2.24"/>
-		<ellipse style="fill:#312D2D;" cx="84.33" cy="28.33" rx="2.16" ry="2.24"/>
-	</g>
-	<g id="eyebrows_1_">
-		<path style="fill:#454140;" d="M95.54,24.32c0.41-0.54,1.36-1.34,3.21-1.34s2.8,0.79,3.21,1.34c0.18,0.24,0.14,0.52,0.01,0.69
-			c-0.12,0.16-0.46,0.3-0.84,0.17c-0.38-0.13-1.13-0.51-2.37-0.52c-1.25,0.01-1.99,0.39-2.37,0.52c-0.38,0.13-0.73-0.01-0.84-0.17
-			C95.4,24.83,95.36,24.56,95.54,24.32z"/>
-		<path style="fill:#454140;" d="M81.13,24.32c0.41-0.54,1.36-1.34,3.21-1.34s2.8,0.79,3.21,1.34c0.18,0.24,0.14,0.52,0.01,0.69
-			c-0.12,0.16-0.46,0.3-0.84,0.17c-0.38-0.13-1.13-0.51-2.37-0.52c-1.25,0.01-1.99,0.39-2.37,0.52c-0.38,0.13-0.73-0.01-0.84-0.17
-			C80.99,24.83,80.95,24.56,81.13,24.32z"/>
-	</g>
-	
-		<linearGradient id="shadow_2_" gradientUnits="userSpaceOnUse" x1="66.8654" y1="50.9231" x2="70.2904" y2="56.5203" gradientTransform="matrix(1 0 0 -1 0 128)">
-		<stop  offset="0" style="stop-color:#FFD29C"/>
-		<stop  offset="1" style="stop-color:#F9DDBD;stop-opacity:0"/>
-	</linearGradient>
-	<polygon id="shadow_1_" style="fill:url(#shadow_2_);" points="66.37,69.83 64.59,74.29 66.03,77.05 69.94,80.12 73.61,72.38 	"/>
-	<g id="hairGroup_3_">
-		<path id="hair_6_" style="fill:#312D2D;" d="M91.79,4.01c-18.18,0-18.04,16.81-18.04,17.08c0,3.44,0.08,7.33,0.33,11.23l2.98-0.01
-			c-0.03-1.29,0.88-9.3,3.58-9.9c9.91-2.23,15.52-7.49,15.52-7.49c1.46,3.18,6.02,6.29,7.66,7.47c1.35,0.97,1.76,8.22,1.73,9.92
-			h3.42c0-0.02,0.01-0.05,0.01-0.07c0.25-3.88,0.33-7.74,0.33-11.16C109.32,20.82,109.97,4.01,91.79,4.01z"/>
-		
-			<radialGradient id="hair_x5F_highlights_6_" cx="91.6881" cy="97.5732" r="22.0729" gradientTransform="matrix(1 0 0 -1.2135 0 148.8334)" gradientUnits="userSpaceOnUse">
-			<stop  offset="0.7945" style="stop-color:#454140;stop-opacity:0"/>
-			<stop  offset="1" style="stop-color:#454140"/>
-		</radialGradient>
-		<path id="hair_x5F_highlights_3_" style="fill:url(#hair_x5F_highlights_6_);" d="M91.79,4.01c-18.18,0-18.04,16.81-18.04,17.08
-			c0,3.44,0.08,7.33,0.33,11.23l2.98-0.01c-0.03-1.29,0.88-9.3,3.58-9.9c9.91-2.23,15.52-7.49,15.52-7.49
-			c1.46,3.18,6.02,6.29,7.66,7.47c1.35,0.97,1.76,8.22,1.73,9.92h3.42c0-0.02,0.01-0.05,0.01-0.07c0.25-3.88,0.33-7.74,0.33-11.16
-			C109.32,20.82,109.97,4.01,91.79,4.01z"/>
-	</g>
-</g>
-<g id="couple_x5F_holding_x5F_hands_x5F_wmn_x5F_left">
-	<g id="pants_1_">
-		<g id="pants_5_">
-			<path style="fill:#7C7C7C;" d="M22.53,74.61v48.08h5.65l7.87-38.21c0.04-0.24,0.24-0.41,0.46-0.41s0.42,0.17,0.46,0.41
-				l7.87,38.21h5.65V74.61H22.53z"/>
-		</g>
-	</g>
-	<g id="shoes_2_">
-		<path style="fill:#424242;" d="M25.48,124h-4.45c-0.82-0.02-1.41-0.96-1.17-1.78c0.74-2.5,2.99-4.32,5.62-4.32
-			c2.68,0,4.96,1.9,5.66,4.46c0.22,0.82-0.39,1.63-1.21,1.63C29.93,124,25.48,124,25.48,124z"/>
-		<path style="fill:#424242;" d="M47.53,124h4.45c0.82-0.02,1.41-0.96,1.17-1.78c-0.74-2.5-2.99-4.32-5.62-4.32
-			c-2.68,0-4.96,1.9-5.66,4.46c-0.22,0.82,0.39,1.63,1.21,1.63C43.08,124,47.53,124,47.53,124z"/>
-	</g>
-	<g id="arm_x5F_left_1_">
-		<g id="arm_x5F_left_x5F_fill_2_">
-			
-				<linearGradient id="SVGID_4_" gradientUnits="userSpaceOnUse" x1="65.2624" y1="74.5075" x2="45.8034" y2="41.4061" gradientTransform="matrix(1 0 0 -1 -40.8976 128)">
-				<stop  offset="0" style="stop-color:#FFD29C"/>
-				<stop  offset="0.3967" style="stop-color:#F9DDBD"/>
-			</linearGradient>
-			<path style="fill:url(#SVGID_4_);" d="M27.99,54.1l-9.7-0.6c0,0-4.5,10-6,13.33c0,0-4.24,6.32-6.17,9.17
-				c-1.88,1.92-2.36,2.62-3.04,5.19c-0.75,2.83-0.4,4.38-0.04,5.06s2.25,2.46,3.42,1.38c1.24-1.15,1.15-5.22,2.31-4.94
-				c0.6,0.15-0.16,1.36-0.23,2.56c-0.07,1.2,0.85,1.41,1.5,1.08c0.33-0.17,1.85-2.71,1.85-2.71l0.65-4.21l15.13-21.24L27.99,54.1z"
-				/>
-		</g>
-	</g>
-	<g id="arm_x5F_left_2_">
-		<g id="arm_x5F_left_x5F_fill_1_">
-			
-				<linearGradient id="SVGID_5_" gradientUnits="userSpaceOnUse" x1="143.1861" y1="53.3833" x2="123.5858" y2="86.7249" gradientTransform="matrix(-0.9962 -0.0869 -0.0869 0.9962 198.3757 12.1515)">
-				<stop  offset="0" style="stop-color:#FFD29C"/>
-				<stop  offset="0.4009" style="stop-color:#F9DDBD"/>
-			</linearGradient>
-			<path style="fill:url(#SVGID_5_);" d="M46.93,57.48l14.15,23.51c0,0-1.53,2.62-0.39,4.91c1.6,1.15,2.32-2.27,2.94-2.36
-				c1.19-0.18,3.08,4.56,4.34,4.56c2.41,1.04,3.53-2.18,3.57-4.08c0.91-3.31-5.37-6.79-5.37-6.79c-1.68-3-4.67-9.8-4.67-9.8
-				c-1.21-3.45-4.82-13.8-4.82-13.8l-9.71-0.25L46.93,57.48z"/>
-		</g>
-	</g>
-	<path id="hair_2_" style="fill:#312D2D;" d="M36.67,4.01c-18.18,0-18.03,16.81-18.03,17.08c0,10.89,0.83,26.27,5.19,32.32
-		c1.73,2.4,5.07,2.53,5.07,2.53l7.52-0.01l7.52,0.01c0,0,3.34-0.13,5.07-2.53c4.36-6.05,5.19-21.43,5.19-32.32
-		C54.2,20.82,54.85,4.01,36.67,4.01z"/>
-	
-		<radialGradient id="hair_x5F_highlights_7_" cx="36.4183" cy="99.3574" r="21.0718" gradientTransform="matrix(1 0 0 -1.1901 0 146.8868)" gradientUnits="userSpaceOnUse">
-		<stop  offset="0.7936" style="stop-color:#454140;stop-opacity:0"/>
-		<stop  offset="1" style="stop-color:#454140"/>
-	</radialGradient>
-	<path id="hair_x5F_highlights_2_" style="fill:url(#hair_x5F_highlights_7_);" d="M36.67,4.01c-18.18,0-18.03,16.81-18.03,17.08
-		c0,10.89,0.83,26.27,5.19,32.32c1.73,2.4,5.07,2.53,5.07,2.53l7.52-0.01l7.52,0.01c0,0,3.34-0.13,5.07-2.53
-		c4.36-6.05,5.19-21.43,5.19-32.32C54.2,20.82,54.85,4.01,36.67,4.01z"/>
-	<g id="shirt_3_">
-		<g id="shirt_x5F_fill_2_">
-			
-				<linearGradient id="SVGID_6_" gradientUnits="userSpaceOnUse" x1="77.3636" y1="84.1861" x2="77.3636" y2="50" gradientTransform="matrix(1 0 0 -1 -40.8976 128)">
-				<stop  offset="0" style="stop-color:#651FFF"/>
-				<stop  offset="0.7047" style="stop-color:#5914F2"/>
-				<stop  offset="1" style="stop-color:#530EEB"/>
-			</linearGradient>
-			<path style="fill:url(#SVGID_6_);" d="M47.08,44.87c-2.42-0.64-6.65-1.06-10.65-1.06c-4-0.01-8.19,0.42-10.61,1.06
-				c-7.55,2.01-9.42,5.56-11.67,11.65l8.28,3.2V78h28V59.72l8.37-3.2C56.54,50.43,54.62,46.88,47.08,44.87z"/>
-		</g>
-	</g>
-	<path id="neck_2_" style="fill:#EDC391;" d="M36.47,40.72h5v5.3c0,2.4-2.03,4.34-4.55,4.34h-0.91c-2.51,0-4.55-1.94-4.55-4.34v-5.3
-		H36.47z"/>
-	<g id="head_2_">
-		<path id="head_x5F_fill_2_" style="fill:#F9DDBD;" d="M36.45,8.39L36.45,8.39L36.45,8.39c7.63,0,14.69,5.67,14.69,17.7
-			c0,9.66-5.98,15.38-11.19,17.22c-1.24,0.44-2.44,0.66-3.5,0.66c-1.06,0-2.25-0.22-3.48-0.65c-5.21-1.83-11.21-7.55-11.21-17.23
-			C21.76,14.06,28.82,8.39,36.45,8.39z"/>
-		<g id="head_x5F_stroke_2_">
-		</g>
-	</g>
-	<path id="mouth_2_" style="fill:#444444;" d="M32.73,35.99c1.4,0.83,5.97,0.83,7.37,0c0.8-0.48,1.62,0.25,1.29,0.98
-		c-0.33,0.72-2.82,2.38-4.98,2.38c-2.16,0-4.62-1.66-4.95-2.38C31.12,36.24,31.93,35.51,32.73,35.99z"/>
-	<path id="nose_2_" style="fill:#DBA689;" d="M34.73,32.4c0.05-0.02,0.09-0.03,0.14-0.04h3.1c0.05,0.01,0.1,0.02,0.14,0.04
-		c0.28,0.11,0.44,0.4,0.3,0.72s-0.75,1.18-1.99,1.18c-1.24,0-1.86-0.87-1.99-1.18S34.45,32.52,34.73,32.4z"/>
-	<g id="eyes_2_">
-		<ellipse style="fill:#312D2D;" cx="43.62" cy="28.33" rx="2.16" ry="2.24"/>
-		<ellipse style="fill:#312D2D;" cx="29.21" cy="28.33" rx="2.16" ry="2.24"/>
-	</g>
-	<g id="eyebrows_2_">
-		<path style="fill:#454140;" d="M40.42,24.32c0.41-0.54,1.36-1.34,3.21-1.34s2.8,0.79,3.21,1.34c0.18,0.24,0.14,0.52,0.01,0.69
-			c-0.12,0.16-0.46,0.3-0.84,0.17c-0.38-0.13-1.13-0.51-2.37-0.52c-1.25,0.01-1.99,0.39-2.37,0.52c-0.38,0.13-0.73-0.01-0.84-0.17
-			C40.28,24.83,40.23,24.56,40.42,24.32z"/>
-		<path style="fill:#454140;" d="M26.01,24.32c0.41-0.54,1.36-1.34,3.21-1.34c1.84,0,2.8,0.79,3.21,1.34
-			c0.18,0.24,0.14,0.52,0.01,0.69c-0.12,0.16-0.46,0.3-0.84,0.17c-0.38-0.13-1.13-0.51-2.37-0.52c-1.25,0.01-1.99,0.39-2.37,0.52
-			C26.46,25.3,26.11,25.16,26,25C25.87,24.83,25.82,24.56,26.01,24.32z"/>
-	</g>
-	<g id="hairGroup_1_">
-		<path id="hair_3_" style="fill:#312D2D;" d="M36.67,4.01c-18.18,0-18.03,16.81-18.03,17.08c0,3.44,0.08,7.33,0.33,11.23l2.98-0.01
-			c-0.02-1.29,0.88-9.3,3.58-9.9c9.91-2.23,15.52-7.49,15.52-7.49c1.46,3.18,6.02,6.29,7.66,7.47c1.35,0.97,1.76,8.22,1.73,9.92
-			h3.42c0-0.02,0.01-0.05,0.01-0.07c0.25-3.88,0.33-7.74,0.33-11.16C54.2,20.82,54.85,4.01,36.67,4.01z"/>
-		
-			<radialGradient id="hair_x5F_highlights_8_" cx="36.5658" cy="97.5732" r="22.0729" gradientTransform="matrix(1 0 0 -1.2135 0 148.8334)" gradientUnits="userSpaceOnUse">
-			<stop  offset="0.7945" style="stop-color:#454140;stop-opacity:0"/>
-			<stop  offset="1" style="stop-color:#454140"/>
-		</radialGradient>
-		<path id="hair_x5F_highlights_4_" style="fill:url(#hair_x5F_highlights_8_);" d="M36.67,4.01c-18.18,0-18.03,16.81-18.03,17.08
-			c0,3.44,0.08,7.33,0.33,11.23l2.98-0.01c-0.02-1.29,0.88-9.3,3.58-9.9c9.91-2.23,15.52-7.49,15.52-7.49
-			c1.46,3.18,6.02,6.29,7.66,7.47c1.35,0.97,1.76,8.22,1.73,9.92h3.42c0-0.02,0.01-0.05,0.01-0.07c0.25-3.88,0.33-7.74,0.33-11.16
-			C54.2,20.82,54.85,4.01,36.67,4.01z"/>
-	</g>
-</g>
-<g id="couple_x5F_holding_x5F_hands_x5F_fingers_x5F_wmn_x5F_right">
-	<g id="fingers_x5F_fill_1_">
-		<path style="fill:#F9DDBD;" d="M67.34,86.4c-0.16-0.07-0.32-0.11-0.5-0.11c-0.04,0-0.07,0.01-0.11,0.02l0.05-0.1
-			c0.28-0.62,0.04-1.36-0.55-1.66c-0.16-0.08-0.33-0.12-0.51-0.12c-0.07,0-0.14,0.02-0.21,0.03c0.25-0.6,0.03-1.31-0.53-1.61
-			c-0.17-0.09-0.35-0.14-0.54-0.14c-0.26,0-0.51,0.1-0.71,0.26c-0.07-0.37-0.29-0.72-0.66-0.91c-0.17-0.09-0.35-0.13-0.53-0.13
-			c-0.46,0-0.87,0.27-1.07,0.7l-0.92,1.96c-0.29,0.62-0.05,1.39,0.58,1.71c0.17,0.09,0.35,0.13,0.54,0.13
-			c0.19,0,0.36-0.06,0.52-0.14c0.01,0.1,0,0.2,0.03,0.29c0.1,0.32,0.3,0.58,0.58,0.73c0.17,0.09,0.35,0.14,0.54,0.14
-			c0.21,0,0.4-0.06,0.57-0.16c0.06,0.39,0.27,0.76,0.63,0.94c0.16,0.08,0.33,0.12,0.51,0.12c0.16,0,0.31-0.04,0.44-0.11
-			c0.08,0.38,0.3,0.72,0.65,0.89c0.16,0.07,0.32,0.11,0.5,0.11c0.47,0,0.9-0.29,1.09-0.74l0.18-0.42
-			C68.21,87.45,67.94,86.69,67.34,86.4z"/>
-	</g>
-	<path id="fingers_x5F_stroke_2_" style="fill:#EDBD82;" d="M67.56,86.32c0.54-1.78-1.46-2.21-1.46-2.21
-		c0.28-1.01-1.32-2.17-2.31-1.59c-1.48-1.48-2.52-0.13-2.66,0.81c0,0,0.74-1.13,1.51-0.77c0.52,0.24,0.51,0.74,0.35,1.22
-		c-0.25,0.75-0.46,1.51-0.46,1.51s0.56-0.95,1.04-1.56c0.16-0.21,0.67-0.63,1.21-0.33c0.54,0.29,0.55,0.96,0.47,1.2
-		c-0.26,0.82-0.93,1.92-0.93,1.92s0.5-0.51,0.92-0.99c0.33-0.38,0.61-0.62,1.11-0.39c0.54,0.25,0.51,0.86,0.35,1.17
-		c-0.33,0.66-0.76,1.45-0.76,1.45s0.78-1.19,1.59-0.52c0.51,0.43,0.06,1.48,0.12,1.42C69.09,87.2,67.56,86.32,67.56,86.32z"/>
-</g>
+<?xml version='1.0' encoding='ASCII'?>
+<svg width="2290" height="2290" preserveAspectRatio="xMinYMin slice" viewBox="249 -407 2290 2290" version="1.1" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="gradient_0" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1952" y1="1662" x2="1738" y2="1266">
+      <stop offset="0%" stop-color="#393134"/>
+      <stop offset="100%" stop-color="#1A1718"/>
+    </linearGradient>
+    <radialGradient id="gradient_1" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1985" fy="-1600" fr="106.8943" cx="-1985" cy="-1600" r="181" gradientTransform="matrix(-0.105,-0.7936,-0.9913,0.1312,0,0)">
+      <stop offset="0%" stop-color="#171418"/>
+      <stop offset="100%" stop-color="#171418" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_2" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="833" fy="2969" fr="0" cx="833" cy="2969" r="88" gradientTransform="matrix(-0.323,0.9464,0.7486,0.2554,0,0)">
+      <stop offset="0%" stop-color="#575455"/>
+      <stop offset="100%" stop-color="#575455" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_3" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="3887" fy="-1300" fr="121.3179" cx="3887" cy="-1300" r="237.663" gradientTransform="matrix(0.1473,0.4909,-0.9578,0.2874,0,0)">
+      <stop offset="0%" stop-color="#1E1A1C"/>
+      <stop offset="100%" stop-color="#1E1A1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_4" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1253" fy="2208" fr="0.308" cx="1253" cy="2208" r="119.8569" gradientTransform="matrix(0.4287,-0.2572,0.5145,0.8575,0,0)">
+      <stop offset="0%" stop-color="#1E1A1C"/>
+      <stop offset="100%" stop-color="#1E1A1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_5" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-4912" fy="80" fr="0.301" cx="-4912" cy="80" r="133.4044" gradientTransform="matrix(-0.3947,-0.307,-0.6139,0.7894,0,0)">
+      <stop offset="0%" stop-color="#1E1A1C"/>
+      <stop offset="100%" stop-color="#1E1A1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_6" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="2348" fy="1632" fr="0" cx="2348" cy="1632" r="77" gradientTransform="matrix(0.6138,-0.0644,0.1043,0.9945,0,0)">
+      <stop offset="0%" stop-color="#413733"/>
+      <stop offset="100%" stop-color="#413733" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_7" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2856" fy="170" fr="37.2041" cx="-2856" cy="170" r="144" gradientTransform="matrix(-0.631,-0.4256,-0.5591,0.8291,0,0)">
+      <stop offset="0%" stop-color="#181518"/>
+      <stop offset="100%" stop-color="#181518" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_8" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2145" fy="-573" fr="22.6819" cx="-2145" cy="-573" r="68" gradientTransform="matrix(-0.6075,-0.7944,-0.61,0.4664,0,0)">
+      <stop offset="0%" stop-color="#050101"/>
+      <stop offset="100%" stop-color="#050101" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_9" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2149" fy="-908" fr="25.0082" cx="-2149" cy="-908" r="78" gradientTransform="matrix(-0.5215,-0.8533,-0.6011,0.3673,0,0)">
+      <stop offset="0%" stop-color="#040002"/>
+      <stop offset="100%" stop-color="#040002" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_10" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-991" fy="2289" fr="0" cx="-991" cy="2289" r="129" gradientTransform="matrix(0.3352,-0.6376,0.8852,0.4653,0,0)">
+      <stop offset="0%" stop-color="#474445"/>
+      <stop offset="100%" stop-color="#474445" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_11" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3577" fy="-252" fr="0" cx="-3577" cy="-252" r="90" gradientTransform="matrix(-0.506,-0.506,-0.7071,0.7071,0,0)">
+      <stop offset="0%" stop-color="#4A4446"/>
+      <stop offset="100%" stop-color="#4A4446" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_12" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-4943" fy="842" fr="0" cx="-4943" cy="842" r="126" gradientTransform="matrix(-0.4604,-0.134,-0.2793,0.9602,0,0)">
+      <stop offset="0%" stop-color="#3B3638"/>
+      <stop offset="100%" stop-color="#3B3638" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_13" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2920" fy="832" fr="0" cx="-2920" cy="832" r="116" gradientTransform="matrix(-0.7616,-0.1904,-0.2426,0.9701,0,0)">
+      <stop offset="0%" stop-color="#464444"/>
+      <stop offset="100%" stop-color="#464444" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_14" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1502" y1="842" x2="1295" y2="840">
+      <stop offset="0%" stop-color="#CF8B86"/>
+      <stop offset="100%" stop-color="#B15F5E"/>
+    </linearGradient>
+    <linearGradient id="gradient_15" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1479" y1="973" x2="1561.6722" y2="942.1224">
+      <stop offset="0%" stop-color="#E6A287"/>
+      <stop offset="100%" stop-color="#E6A287" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_16" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="20214" fy="420" fr="0" cx="20214" cy="420" r="1192" gradientTransform="matrix(0.1036,0.0129,-0.1235,0.9923,0,0)">
+      <stop offset="0%" stop-color="#FF9F85"/>
+      <stop offset="100%" stop-color="#E5B1A2" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_17" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="12760" fy="620" fr="39.3997" cx="12760" cy="620" r="453" gradientTransform="matrix(0.157,0.0016,-0.01,1.0,0,0)">
+      <stop offset="0%" stop-color="#CA917A"/>
+      <stop offset="100%" stop-color="#CA917A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_18" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1158" fy="-1778" fr="0" cx="1158" cy="-1778" r="231" gradientTransform="matrix(0.403,0.9152,-0.8945,0.3939,0,0)">
+      <stop offset="0%" stop-color="#CF9895"/>
+      <stop offset="100%" stop-color="#CF9895" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_19" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3277" fy="973" fr="199.1704" cx="-3277" cy="973" r="312" gradientTransform="matrix(-0.4947,0,0,1,0,0)">
+      <stop offset="0%" stop-color="#6A5290" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#6A5290"/>
+    </radialGradient>
+    <radialGradient id="gradient_20" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2106" fy="-53" fr="0" cx="-2106" cy="-53" r="148" gradientTransform="matrix(-0.7972,-0.6037,-0.4553,0.6012,0,0)">
+      <stop offset="0%" stop-color="#765887"/>
+      <stop offset="100%" stop-color="#765887" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_21" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1540" y1="955" x2="1540" y2="989">
+      <stop offset="0%" stop-color="#5A2E9D"/>
+      <stop offset="100%" stop-color="#5A2E9D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_22" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1731" fy="1237" fr="69.8224" cx="-1731" cy="1237" r="278" gradientTransform="matrix(-0.227,0.0811,0.3363,0.9417,0,0)">
+      <stop offset="0%" stop-color="#674EA1"/>
+      <stop offset="100%" stop-color="#8065B2" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_23" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="740" y1="967" x2="740" y2="984">
+      <stop offset="0%" stop-color="#6D4CA1"/>
+      <stop offset="100%" stop-color="#7055A4" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_24" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1613" y1="130" x2="1629" y2="130">
+      <stop offset="0%" stop-color="#A5949B"/>
+      <stop offset="100%" stop-color="#A5949B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_25" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1768" y1="133" x2="1624" y2="133">
+      <stop offset="0%" stop-color="#9E92AA" stop-opacity="0.5"/>
+      <stop offset="26%" stop-color="#AAA1B4"/>
+      <stop offset="41%" stop-color="#AAA1B4"/>
+      <stop offset="74%" stop-color="#9E92AA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#9E92AA" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="gradient_26" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="2020" y1="133" x2="1847.5037" y2="133">
+      <stop offset="0%" stop-color="#ABA1B5" stop-opacity="0.2"/>
+      <stop offset="30%" stop-color="#AAA1B4"/>
+      <stop offset="49%" stop-color="#AAA1B4"/>
+      <stop offset="57%" stop-color="#AAA1B4"/>
+      <stop offset="84%" stop-color="#ABA1B5" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#261F2C" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="gradient_27" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1805" y1="722" x2="1805" y2="691">
+      <stop offset="0%" stop-color="#966D92"/>
+      <stop offset="100%" stop-color="#966D92" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_28" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1211" fy="1954" fr="0" cx="-1211" cy="1954" r="134" gradientTransform="matrix(0,0.145,1,0,0,0)">
+      <stop offset="0%" stop-color="#AA9BA7"/>
+      <stop offset="100%" stop-color="#AA9BA7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_29" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-571" fy="20102" fr="0" cx="-571" cy="20102" r="510" gradientTransform="matrix(0,-1,0.0898,0,0,0)">
+      <stop offset="0%" stop-color="#4E425A"/>
+      <stop offset="100%" stop-color="#4E425A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_30" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="3051" fy="1805" fr="0" cx="3051" cy="1805" r="138" gradientTransform="matrix(0,0.1873,1,0,0,0)">
+      <stop offset="0%" stop-color="#704C8E"/>
+      <stop offset="100%" stop-color="#704C8E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_31" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="820" fy="1804" fr="0" cx="820" cy="1804" r="219" gradientTransform="matrix(0,0.8223,1,0,0,0)">
+      <stop offset="0%" stop-color="#9E92AA"/>
+      <stop offset="48%" stop-color="#9E92AA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#9E92AA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_32" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-669" fy="1718" fr="0" cx="-669" cy="1718" r="87" gradientTransform="matrix(0,0.2721,1,0,0,0)">
+      <stop offset="0%" stop-color="#AA9BA7"/>
+      <stop offset="100%" stop-color="#AA9BA7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_33" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-530" fy="3252" fr="0" cx="-530" cy="3252" r="72" gradientTransform="matrix(0,-1,0.5547,0,0,0)">
+      <stop offset="0%" stop-color="#4E425A"/>
+      <stop offset="100%" stop-color="#4E425A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_34" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1643" y1="-254" x2="1768.8675" y2="-238.8959">
+      <stop offset="0%" stop-color="#5A3F7C"/>
+      <stop offset="100%" stop-color="#462F5E"/>
+    </linearGradient>
+    <radialGradient id="gradient_35" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1275" fy="-2326" fr="0" cx="1275" cy="-2326" r="134" gradientTransform="matrix(0.8917,0.4526,-0.1764,0.3478,0,0)">
+      <stop offset="0%" stop-color="#635185"/>
+      <stop offset="100%" stop-color="#635185" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_36" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1805" y1="1220" x2="1805" y2="718">
+      <stop offset="0%" stop-color="#7D5EC3"/>
+      <stop offset="100%" stop-color="#6D4CBA"/>
+    </linearGradient>
+    <radialGradient id="gradient_37" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3519" fy="-384" fr="0" cx="-3519" cy="-384" r="352" gradientTransform="matrix(-0.4916,-0.4165,-0.6464,0.763,0,0)">
+      <stop offset="0%" stop-color="#A282D2"/>
+      <stop offset="100%" stop-color="#8466C9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_38" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1889" y1="720.9068" x2="1889" y2="743">
+      <stop offset="0%" stop-color="#633F99"/>
+      <stop offset="100%" stop-color="#704FBC" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_39" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="578" fy="1926" fr="650.1379" cx="578" cy="1926" r="739.6463" gradientTransform="matrix(-0.1163,0.7404,0.9879,0.1552,0,0)">
+      <stop offset="0%" stop-color="#733B64" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#4F2646"/>
+    </radialGradient>
+    <radialGradient id="gradient_40" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="4152" fy="744" fr="0" cx="4152" cy="744" r="294.4684" gradientTransform="matrix(0.4932,0.0822,-0.1644,0.9864,0,0)">
+      <stop offset="0%" stop-color="#9479D8"/>
+      <stop offset="100%" stop-color="#7353BE" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_41" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1745" fy="1112" fr="0" cx="1745" cy="1112" r="266.2317">
+      <stop offset="0%" stop-color="#9479D8" stop-opacity="0.5"/>
+      <stop offset="100%" stop-color="#7353BE" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_42" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1588" y1="812" x2="1629.7656" y2="812">
+      <stop offset="0%" stop-color="#A18FCF"/>
+      <stop offset="100%" stop-color="#A18FCF" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_43" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1110" fy="1974" fr="37.4191" cx="1110" cy="1974" r="154" gradientTransform="matrix(0.6751,-0.408,0.5172,0.8559,0,0)">
+      <stop offset="0%" stop-color="#D28D8A"/>
+      <stop offset="100%" stop-color="#F5B39E"/>
+    </radialGradient>
+    <linearGradient id="gradient_44" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="573" y1="573" x2="970" y2="573">
+      <stop offset="0%" stop-color="#CC9987"/>
+      <stop offset="100%" stop-color="#AC7864"/>
+    </linearGradient>
+    <radialGradient id="gradient_45" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1021" fy="-252" fr="199.4794" cx="1021" cy="-252" r="423.815" gradientTransform="matrix(0.5469,0.6096,-0.7444,0.6678,0,0)">
+      <stop offset="0%" stop-color="#E5B1A5"/>
+      <stop offset="100%" stop-color="#FFD8C1"/>
+    </radialGradient>
+    <radialGradient id="gradient_46" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="320" fy="3923" fr="0" cx="320" cy="3923" r="203" gradientTransform="matrix(0.8723,-0.4889,0.1382,0.2466,0,0)">
+      <stop offset="0%" stop-color="#DBA98B"/>
+      <stop offset="100%" stop-color="#DBA98B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_47" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="741" fy="651" fr="219.3304" cx="741" cy="651" r="305" gradientTransform="matrix(0.9972,0.0742,-0.058,0.7796,0,0)">
+      <stop offset="0%" stop-color="#F4B89E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#F5B99D"/>
+    </radialGradient>
+    <radialGradient id="gradient_48" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-802" fy="742" fr="162.0049" cx="-802" cy="742" r="243" gradientTransform="matrix(-1,0,0,0.7889,0,0)">
+      <stop offset="0%" stop-color="#BC8272" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#BC8272"/>
+    </radialGradient>
+    <radialGradient id="gradient_49" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3121" fy="533" fr="0" cx="-3121" cy="533" r="301" gradientTransform="matrix(-0.6785,-0.3129,-0.4188,0.9081,0,0)">
+      <stop offset="0%" stop-color="#FFE644"/>
+      <stop offset="100%" stop-color="#F0A024"/>
+    </radialGradient>
+    <radialGradient id="gradient_50" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2321" fy="471" fr="0" cx="-2321" cy="471" r="75" gradientTransform="matrix(-0.884,-0.4676,-0.3967,0.75,0,0)">
+      <stop offset="0%" stop-color="#FFE842"/>
+      <stop offset="100%" stop-color="#FFE842" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_51" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1996" fy="-1447" fr="0" cx="1996" cy="-1447" r="165" gradientTransform="matrix(0.1597,0.7718,-0.9793,0.2026,0,0)">
+      <stop offset="0%" stop-color="#E4883F"/>
+      <stop offset="100%" stop-color="#E4883F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_52" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2344" fy="1796" fr="260.1094" cx="-2344" cy="1796" r="372" gradientTransform="matrix(0,-0.6296,1,0,0,0)">
+      <stop offset="0%" stop-color="#F3943B" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#D58820"/>
+    </radialGradient>
+    <radialGradient id="gradient_53" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3674" fy="871" fr="267.3404" cx="-3674" cy="871" r="305" gradientTransform="matrix(-0.5598,-0.1548,-0.2665,0.9638,0,0)">
+      <stop offset="0%" stop-color="#D4993E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#D4993E"/>
+    </radialGradient>
+    <radialGradient id="gradient_54" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1809" fy="1877" fr="0" cx="1809" cy="1877" r="44" gradientTransform="matrix(0,0.8148,1,0,0,0)">
+      <stop offset="0%" stop-color="#FFBB31"/>
+      <stop offset="100%" stop-color="#FFBB31" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_55" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1686" fy="1744" fr="0" cx="1686" cy="1744" r="49" gradientTransform="matrix(0,0.8725,1,0,0,0)">
+      <stop offset="0%" stop-color="#F09429"/>
+      <stop offset="100%" stop-color="#F09429" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_56" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3121" fy="533" fr="0" cx="-3121" cy="533" r="301" gradientTransform="matrix(-0.6785,-0.3129,-0.4188,0.9081,0,0)">
+      <stop offset="0%" stop-color="#FFC59D"/>
+      <stop offset="100%" stop-color="#D39B88"/>
+    </radialGradient>
+    <radialGradient id="gradient_57" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2321" fy="471" fr="0" cx="-2321" cy="471" r="75" gradientTransform="matrix(-0.884,-0.4676,-0.3967,0.75,0,0)">
+      <stop offset="0%" stop-color="#FFC89E"/>
+      <stop offset="100%" stop-color="#FFC89E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_58" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1996" fy="-1447" fr="0" cx="1996" cy="-1447" r="165" gradientTransform="matrix(0.1597,0.7718,-0.9793,0.2026,0,0)">
+      <stop offset="0%" stop-color="#B97783"/>
+      <stop offset="100%" stop-color="#B97783" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_59" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1992" fy="1805" fr="216.9701" cx="-1992" cy="1805" r="317" gradientTransform="matrix(0,-0.7377,1,0,0,0)">
+      <stop offset="0%" stop-color="#BD8381" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#A46E69"/>
+    </radialGradient>
+    <radialGradient id="gradient_60" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3432" fy="1131" fr="254.5035" cx="-3432" cy="1131" r="313" gradientTransform="matrix(-0.5756,-0.0774,-0.1333,0.9911,0,0)">
+      <stop offset="0%" stop-color="#E3AB91" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#E3AB91"/>
+    </radialGradient>
+    <radialGradient id="gradient_61" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="2118" fy="1877" fr="13.4539" cx="2118" cy="1877" r="52" gradientTransform="matrix(0,0.6956,1,0,0,0)">
+      <stop offset="0%" stop-color="#E3A48E"/>
+      <stop offset="100%" stop-color="#E3A48E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_62" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1686" fy="1744" fr="0" cx="1686" cy="1744" r="49" gradientTransform="matrix(0,0.8725,1,0,0,0)">
+      <stop offset="0%" stop-color="#C2847A"/>
+      <stop offset="100%" stop-color="#C2847A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_63" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-6468" fy="1427" fr="0" cx="-6468" cy="1427" r="139" gradientTransform="matrix(-0.3038,0,0,1,0,0)">
+      <stop offset="0%" stop-color="#F4C099"/>
+      <stop offset="100%" stop-color="#F4C099" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_64" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2313" fy="2096" fr="0" cx="-2313" cy="2096" r="284" gradientTransform="matrix(0.1279,-0.4667,0.9644,0.2643,0,0)">
+      <stop offset="0%" stop-color="#BE7C5A"/>
+      <stop offset="100%" stop-color="#BE7C5A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_65" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3121" fy="533" fr="0" cx="-3121" cy="533" r="301" gradientTransform="matrix(-0.6785,-0.3129,-0.4188,0.9081,0,0)">
+      <stop offset="0%" stop-color="#FFD7BF"/>
+      <stop offset="100%" stop-color="#D59F97"/>
+    </radialGradient>
+    <radialGradient id="gradient_66" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2289" fy="1159" fr="0" cx="-2289" cy="1159" r="121" gradientTransform="matrix(-0.8983,-0.1171,-0.1292,0.9916,0,0)">
+      <stop offset="0%" stop-color="#FFDEBF"/>
+      <stop offset="100%" stop-color="#FFDEBF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_67" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="2191" fy="-1234" fr="0" cx="2191" cy="-1234" r="160" gradientTransform="matrix(0.2571,0.745,-0.9453,0.3262,0,0)">
+      <stop offset="0%" stop-color="#B87C92"/>
+      <stop offset="100%" stop-color="#B87C92" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_68" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1698" fy="1805" fr="138.9041" cx="-1698" cy="1805" r="245" gradientTransform="matrix(0,-0.8639,1,0,0,0)">
+      <stop offset="0%" stop-color="#CD9897" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#B4807E"/>
+    </radialGradient>
+    <radialGradient id="gradient_69" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3611" fy="1021" fr="302.8885" cx="-3611" cy="1021" r="381" gradientTransform="matrix(-0.5699,-0.1118,-0.1926,0.9813,0,0)">
+      <stop offset="0%" stop-color="#E2A895" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#E2A895"/>
+    </radialGradient>
+    <radialGradient id="gradient_70" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1809" fy="1877" fr="0" cx="1809" cy="1877" r="44" gradientTransform="matrix(0,0.8148,1,0,0,0)">
+      <stop offset="0%" stop-color="#F6BAA9"/>
+      <stop offset="100%" stop-color="#F6BAA9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_71" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1697" fy="1739" fr="0" cx="1697" cy="1739" r="47" gradientTransform="matrix(0,0.8725,1,0,0,0)">
+      <stop offset="0%" stop-color="#D09790"/>
+      <stop offset="100%" stop-color="#D09790" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_72" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-9853" fy="1427" fr="0" cx="-9853" cy="1427" r="203" gradientTransform="matrix(-0.1994,0,0,1,0,0)">
+      <stop offset="0%" stop-color="#FFD8BC"/>
+      <stop offset="100%" stop-color="#FFD8BC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_73" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1787" fy="2163" fr="0" cx="-1787" cy="2163" r="231" gradientTransform="matrix(0.179,-0.5454,0.9502,0.3118,0,0)">
+      <stop offset="0%" stop-color="#A47463"/>
+      <stop offset="100%" stop-color="#A47463" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_74" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-878" fy="-313" fr="1867.1406" cx="-878" cy="-313" r="2475.0469" gradientTransform="matrix(0.3236,0.9462,-0.6476,0.2215,0,0)">
+      <stop offset="0%" stop-color="#DFA78B"/>
+      <stop offset="100%" stop-color="#DFA78B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_75" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="849" fy="3746" fr="1.3477" cx="849" cy="3746" r="80" gradientTransform="matrix(-0.2738,0.9618,0.5503,0.1567,0,0)">
+      <stop offset="0%" stop-color="#FDC9A8"/>
+      <stop offset="100%" stop-color="#FDC9A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_76" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1772" y1="1403" x2="1798.8266" y2="1398.8728">
+      <stop offset="0%" stop-color="#D1987A"/>
+      <stop offset="100%" stop-color="#D1987A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_77" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1805" y1="1377" x2="1805" y2="1396">
+      <stop offset="0%" stop-color="#C57F82"/>
+      <stop offset="100%" stop-color="#C57F82" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_78" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1771" y1="1332" x2="1780.4633" y2="1347.5469">
+      <stop offset="0%" stop-color="#D8A29E"/>
+      <stop offset="100%" stop-color="#D8A29E" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_79" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-828" fy="3047" fr="163.7523" cx="-828" cy="3047" r="196.9352" gradientTransform="matrix(0.2656,-0.9641,0.6518,0.1796,0,0)">
+      <stop offset="0%" stop-color="#202020" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#444443"/>
+      <stop offset="100%" stop-color="#202020" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_80" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1348" fy="2736" fr="159.4688" cx="-1348" cy="2736" r="189.2307" gradientTransform="matrix(0,-1,0.6857,0,0,0)">
+      <stop offset="0%" stop-color="#202020" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#444443"/>
+      <stop offset="100%" stop-color="#202020" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_81" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2326" fy="1873" fr="32.8821" cx="-2326" cy="1873" r="41" gradientTransform="matrix(0,-0.6287,1,0,0,0)">
+      <stop offset="0%" stop-color="#925C51"/>
+      <stop offset="100%" stop-color="#694B43"/>
+      <stop offset="100%" stop-color="#804D49"/>
+      <stop offset="100%" stop-color="#85534D"/>
+    </radialGradient>
+    <linearGradient id="gradient_82" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1865.0261" y1="1464.0316" x2="1859.9222" y2="1470.0924">
+      <stop offset="0%" stop-color="#FFE6E2" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFE6E2"/>
+    </linearGradient>
+    <linearGradient id="gradient_83" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1898" y1="1461" x2="1888.3077" y2="1454.5385">
+      <stop offset="0%" stop-color="#B4948D"/>
+      <stop offset="100%" stop-color="#B4948D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_84" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2326" fy="1736" fr="32.8821" cx="-2326" cy="1736" r="41" gradientTransform="matrix(0,-0.6287,1,0,0,0)">
+      <stop offset="0%" stop-color="#925C51"/>
+      <stop offset="100%" stop-color="#694B43"/>
+      <stop offset="100%" stop-color="#804D49"/>
+      <stop offset="100%" stop-color="#85534D"/>
+    </radialGradient>
+    <linearGradient id="gradient_85" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1209" y1="658" x2="1166.277" y2="631.5525">
+      <stop offset="0%" stop-color="#B4948D"/>
+      <stop offset="100%" stop-color="#B4948D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_86" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1730.3366" y1="1462.1588" x2="1725" y2="1471">
+      <stop offset="0%" stop-color="#FFE6E2" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFE6E2"/>
+    </linearGradient>
+    <radialGradient id="gradient_87" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3327" fy="-203" fr="163.0014" cx="-3327" cy="-203" r="255" gradientTransform="matrix(-0.2663,-0.5406,-0.8971,0.4419,0,0)">
+      <stop offset="0%" stop-color="#1F0D24" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#1F0D24"/>
+    </radialGradient>
+    <radialGradient id="gradient_88" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-4038" fy="-737" fr="0" cx="-4038" cy="-737" r="96" gradientTransform="matrix(-0.0707,-0.4487,-0.9878,0.1557,0,0)">
+      <stop offset="0%" stop-color="#4C4749"/>
+      <stop offset="100%" stop-color="#4C4749" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_89" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1158" y1="1678" x2="944" y2="1282">
+      <stop offset="0%" stop-color="#393134"/>
+      <stop offset="100%" stop-color="#1A1718"/>
+    </linearGradient>
+    <radialGradient id="gradient_90" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1874" fy="-811" fr="106.8943" cx="-1874" cy="-811" r="181" gradientTransform="matrix(-0.105,-0.7936,-0.9913,0.1312,0,0)">
+      <stop offset="0%" stop-color="#171418"/>
+      <stop offset="100%" stop-color="#171418" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_91" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1066" fy="1565" fr="0" cx="1066" cy="1565" r="77" gradientTransform="matrix(0.6138,-0.0644,0.1043,0.9945,0,0)">
+      <stop offset="0%" stop-color="#413733"/>
+      <stop offset="100%" stop-color="#413733" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_92" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2002" fy="628" fr="37.2041" cx="-2002" cy="628" r="144" gradientTransform="matrix(-0.631,-0.4256,-0.5591,0.8291,0,0)">
+      <stop offset="0%" stop-color="#181518"/>
+      <stop offset="100%" stop-color="#181518" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_93" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1675" fy="261" fr="22.6819" cx="-1675" cy="261" r="68" gradientTransform="matrix(-0.6075,-0.7944,-0.61,0.4664,0,0)">
+      <stop offset="0%" stop-color="#050101"/>
+      <stop offset="100%" stop-color="#050101" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_94" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1749" fy="66" fr="25.0082" cx="-1749" cy="66" r="78" gradientTransform="matrix(-0.5215,-0.8533,-0.6011,0.3673,0,0)">
+      <stop offset="0%" stop-color="#040002"/>
+      <stop offset="100%" stop-color="#040002" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_95" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1524" fy="1594" fr="0" cx="-1524" cy="1594" r="129" gradientTransform="matrix(0.3352,-0.6376,0.8852,0.4653,0,0)">
+      <stop offset="0%" stop-color="#474445"/>
+      <stop offset="100%" stop-color="#474445" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_96" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2808" fy="321" fr="0" cx="-2808" cy="321" r="90" gradientTransform="matrix(-0.506,-0.506,-0.7071,0.7071,0,0)">
+      <stop offset="0%" stop-color="#4A4446"/>
+      <stop offset="100%" stop-color="#4A4446" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_97" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3362" fy="1079" fr="0" cx="-3362" cy="1079" r="126" gradientTransform="matrix(-0.4604,-0.134,-0.2793,0.9602,0,0)">
+      <stop offset="0%" stop-color="#3B3638"/>
+      <stop offset="100%" stop-color="#3B3638" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_98" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1943" fy="1040" fr="0" cx="-1943" cy="1040" r="116" gradientTransform="matrix(-0.7616,-0.1904,-0.2426,0.9701,0,0)">
+      <stop offset="0%" stop-color="#464444"/>
+      <stop offset="100%" stop-color="#464444" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_99" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1105" fy="2025" fr="0" cx="1105" cy="2025" r="88" gradientTransform="matrix(-0.323,0.9464,0.7486,0.2554,0,0)">
+      <stop offset="0%" stop-color="#575455"/>
+      <stop offset="100%" stop-color="#575455" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_100" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="3472" fy="-535" fr="121.3179" cx="3472" cy="-535" r="237.663" gradientTransform="matrix(0.1473,0.4909,-0.9578,0.2874,0,0)">
+      <stop offset="0%" stop-color="#1E1A1C"/>
+      <stop offset="100%" stop-color="#1E1A1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_101" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-125" fy="1813" fr="0.308" cx="-125" cy="1813" r="119.8569" gradientTransform="matrix(0.4287,-0.2572,0.5145,0.8575,0,0)">
+      <stop offset="0%" stop-color="#1E1A1C"/>
+      <stop offset="100%" stop-color="#1E1A1C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_102" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-3678" fy="580" fr="0.301" cx="-3678" cy="580" r="133.4044" gradientTransform="matrix(-0.3947,-0.307,-0.6139,0.7894,0,0)">
+      <stop offset="0%" stop-color="#1E1A1C"/>
+      <stop offset="100%" stop-color="#1E1A1C" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_103" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1278.7287" y1="654.5546" x2="1347.2967" y2="677.0975">
+      <stop offset="0%" stop-color="#E59484"/>
+      <stop offset="100%" stop-color="#E59484" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_104" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1423.6695" y1="631.3839" x2="1389.1972" y2="620.3821">
+      <stop offset="0%" stop-color="#DA9B85"/>
+      <stop offset="100%" stop-color="#DA9B85" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_105" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="14" fy="5804" fr="20.0404" cx="14" cy="5804" r="94" gradientTransform="matrix(-0.3162,0.9487,0.2394,0.0798,0,0)">
+      <stop offset="0%" stop-color="#C68A8B"/>
+      <stop offset="100%" stop-color="#C68A8B" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_106" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1301.7642" y1="693.6974" x2="1406.5038" y2="723.8204">
+      <stop offset="0%" stop-color="#DCA08C" stop-opacity="0"/>
+      <stop offset="18%" stop-color="#F1BFAF" stop-opacity="0.2"/>
+      <stop offset="39%" stop-color="#F1BFAF"/>
+      <stop offset="46%" stop-color="#F1BFAF"/>
+      <stop offset="100%" stop-color="#DCA08C" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_107" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-6" fy="1502" fr="0" cx="-6" cy="1502" r="114" gradientTransform="matrix(0.3162,-0.9487,0.9487,0.3162,0,0)">
+      <stop offset="0%" stop-color="#C68A8B"/>
+      <stop offset="100%" stop-color="#C68A8B" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_108" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-5501" fy="689" fr="122.5234" cx="-5501" cy="689" r="891" gradientTransform="matrix(-0.149,0,0,1,0,0)">
+      <stop offset="0%" stop-color="#B3786C"/>
+      <stop offset="100%" stop-color="#B3786C" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_109" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1813" fy="985" fr="199.1704" cx="-1813" cy="985" r="312" gradientTransform="matrix(-0.4586,0,0,1,0,0)">
+      <stop offset="0%" stop-color="#6A5290" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#6A5290"/>
+    </radialGradient>
+    <radialGradient id="gradient_110" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1494" fy="515" fr="0" cx="-1494" cy="515" r="141" gradientTransform="matrix(-0.7744,-0.6326,-0.4857,0.5945,0,0)">
+      <stop offset="0%" stop-color="#765887"/>
+      <stop offset="100%" stop-color="#765887" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_111" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="756" y1="967" x2="756" y2="1001">
+      <stop offset="0%" stop-color="#5A2E9D"/>
+      <stop offset="100%" stop-color="#5A2E9D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_112" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="819" y1="142" x2="835" y2="142">
+      <stop offset="0%" stop-color="#A5949B"/>
+      <stop offset="100%" stop-color="#A5949B" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_113" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="974" y1="145" x2="830" y2="145">
+      <stop offset="0%" stop-color="#9E92AA" stop-opacity="0.5"/>
+      <stop offset="26%" stop-color="#AAA1B4"/>
+      <stop offset="41%" stop-color="#AAA1B4"/>
+      <stop offset="74%" stop-color="#9E92AA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#9E92AA" stop-opacity="0.2"/>
+    </linearGradient>
+    <linearGradient id="gradient_114" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1226" y1="145" x2="1053.5037" y2="145">
+      <stop offset="0%" stop-color="#ABA1B5" stop-opacity="0.2"/>
+      <stop offset="30%" stop-color="#AAA1B4"/>
+      <stop offset="49%" stop-color="#AAA1B4"/>
+      <stop offset="57%" stop-color="#AAA1B4"/>
+      <stop offset="84%" stop-color="#ABA1B5" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#261F2C" stop-opacity="0.1"/>
+    </linearGradient>
+    <linearGradient id="gradient_115" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1011" y1="734" x2="1011" y2="703">
+      <stop offset="0%" stop-color="#966D92"/>
+      <stop offset="100%" stop-color="#966D92" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_116" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1128" fy="1160" fr="0" cx="-1128" cy="1160" r="134" gradientTransform="matrix(0,0.145,1,0,0,0)">
+      <stop offset="0%" stop-color="#AA9BA7"/>
+      <stop offset="100%" stop-color="#AA9BA7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_117" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-583" fy="11257" fr="0" cx="-583" cy="11257" r="510" gradientTransform="matrix(0,-1,0.0898,0,0,0)">
+      <stop offset="0%" stop-color="#4E425A"/>
+      <stop offset="100%" stop-color="#4E425A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_118" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="3115" fy="1011" fr="0" cx="3115" cy="1011" r="138" gradientTransform="matrix(0,0.1873,1,0,0,0)">
+      <stop offset="0%" stop-color="#704C8E"/>
+      <stop offset="100%" stop-color="#704C8E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_119" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="834" fy="1010" fr="0" cx="834" cy="1010" r="219" gradientTransform="matrix(0,0.8223,1,0,0,0)">
+      <stop offset="0%" stop-color="#9E92AA"/>
+      <stop offset="48%" stop-color="#9E92AA" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#9E92AA" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_120" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-625" fy="924" fr="0" cx="-625" cy="924" r="87" gradientTransform="matrix(0,0.2721,1,0,0,0)">
+      <stop offset="0%" stop-color="#AA9BA7"/>
+      <stop offset="100%" stop-color="#AA9BA7" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_121" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-542" fy="1820" fr="0" cx="-542" cy="1820" r="72" gradientTransform="matrix(0,-1,0.5547,0,0,0)">
+      <stop offset="0%" stop-color="#4E425A"/>
+      <stop offset="100%" stop-color="#4E425A" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_122" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1618" fy="1011" fr="65.0698" cx="-1618" cy="1011" r="102" gradientTransform="matrix(0,-0.7888,1,0,0,0)">
+      <stop offset="0%" stop-color="#FA9E1E"/>
+      <stop offset="100%" stop-color="#FFB614"/>
+    </radialGradient>
+    <linearGradient id="gradient_123" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="573" y1="573" x2="970" y2="573">
+      <stop offset="0%" stop-color="#C48B78"/>
+      <stop offset="100%" stop-color="#B47860"/>
+    </linearGradient>
+    <radialGradient id="gradient_124" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1025" fy="196" fr="256.9747" cx="1025" cy="196" r="406.1663" gradientTransform="matrix(0.7456,0.3389,-0.4138,0.9104,0,0)">
+      <stop offset="0%" stop-color="#E1A792"/>
+      <stop offset="100%" stop-color="#F6C3A3"/>
+    </radialGradient>
+    <radialGradient id="gradient_125" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="562" fy="1937" fr="0" cx="562" cy="1937" r="139" gradientTransform="matrix(0.9615,-0.2747,0.1444,0.5055,0,0)">
+      <stop offset="0%" stop-color="#D59566"/>
+      <stop offset="100%" stop-color="#D59566" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_126" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-629" fy="1244" fr="39.0512" cx="-629" cy="1244" r="55" gradientTransform="matrix(0.3466,-0.938,0.938,0.3466,0,0)">
+      <stop offset="0%" stop-color="#E3A280" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#E3A280"/>
+    </radialGradient>
+    <radialGradient id="gradient_127" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1012" fy="-1002" fr="29.2229" cx="1012" cy="-1002" r="51" gradientTransform="matrix(0.0003,1,-0.9566,0.0003,0,0)">
+      <stop offset="0%" stop-color="#B0725A" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#B0725A"/>
+    </radialGradient>
+    <radialGradient id="gradient_128" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2165" fy="880" fr="0" cx="-2165" cy="880" r="301" gradientTransform="matrix(-0.6785,-0.3129,-0.4188,0.9081,0,0)">
+      <stop offset="0%" stop-color="#FFE644"/>
+      <stop offset="100%" stop-color="#F0A024"/>
+    </radialGradient>
+    <radialGradient id="gradient_129" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1626" fy="926" fr="0" cx="-1626" cy="926" r="75" gradientTransform="matrix(-0.884,-0.4676,-0.3967,0.75,0,0)">
+      <stop offset="0%" stop-color="#FFE842"/>
+      <stop offset="100%" stop-color="#FFE842" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_130" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1812" fy="-667" fr="0" cx="1812" cy="-667" r="165" gradientTransform="matrix(0.1597,0.7718,-0.9793,0.2026,0,0)">
+      <stop offset="0%" stop-color="#E4883F"/>
+      <stop offset="100%" stop-color="#E4883F" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_131" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2369" fy="1002" fr="260.1094" cx="-2369" cy="1002" r="372" gradientTransform="matrix(0,-0.6296,1,0,0,0)">
+      <stop offset="0%" stop-color="#F3943B" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#D58820"/>
+    </radialGradient>
+    <radialGradient id="gradient_132" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2363" fy="1098" fr="267.3404" cx="-2363" cy="1098" r="305" gradientTransform="matrix(-0.5598,-0.1548,-0.2665,0.9638,0,0)">
+      <stop offset="0%" stop-color="#D4993E" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#D4993E"/>
+    </radialGradient>
+    <radialGradient id="gradient_133" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1828" fy="1083" fr="0" cx="1828" cy="1083" r="44" gradientTransform="matrix(0,0.8148,1,0,0,0)">
+      <stop offset="0%" stop-color="#FFBB31"/>
+      <stop offset="100%" stop-color="#FFBB31" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_134" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1704" fy="950" fr="0" cx="1704" cy="950" r="49" gradientTransform="matrix(0,0.8725,1,0,0,0)">
+      <stop offset="0%" stop-color="#F09429"/>
+      <stop offset="100%" stop-color="#F09429" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_135" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2165" fy="880" fr="0" cx="-2165" cy="880" r="301" gradientTransform="matrix(-0.6785,-0.3129,-0.4188,0.9081,0,0)">
+      <stop offset="0%" stop-color="#FFD7BF"/>
+      <stop offset="100%" stop-color="#D59F97"/>
+    </radialGradient>
+    <radialGradient id="gradient_136" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1423" fy="1278" fr="0" cx="-1423" cy="1278" r="121" gradientTransform="matrix(-0.8983,-0.1171,-0.1292,0.9916,0,0)">
+      <stop offset="0%" stop-color="#FFDEBF"/>
+      <stop offset="100%" stop-color="#FFDEBF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_137" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1882" fy="-478" fr="0" cx="1882" cy="-478" r="160" gradientTransform="matrix(0.2571,0.745,-0.9453,0.3262,0,0)">
+      <stop offset="0%" stop-color="#B87C92"/>
+      <stop offset="100%" stop-color="#B87C92" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_138" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1717" fy="1011" fr="138.9041" cx="-1717" cy="1011" r="245" gradientTransform="matrix(0,-0.8639,1,0,0,0)">
+      <stop offset="0%" stop-color="#CD9897" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#B4807E"/>
+    </radialGradient>
+    <radialGradient id="gradient_139" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2275" fy="1190" fr="302.8885" cx="-2275" cy="1190" r="381" gradientTransform="matrix(-0.5699,-0.1118,-0.1926,0.9813,0,0)">
+      <stop offset="0%" stop-color="#E2A895" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#E2A895"/>
+    </radialGradient>
+    <radialGradient id="gradient_140" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1828" fy="1083" fr="0" cx="1828" cy="1083" r="44" gradientTransform="matrix(0,0.8148,1,0,0,0)">
+      <stop offset="0%" stop-color="#F6BAA9"/>
+      <stop offset="100%" stop-color="#F6BAA9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_141" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1716" fy="945" fr="0" cx="1716" cy="945" r="47" gradientTransform="matrix(0,0.8725,1,0,0,0)">
+      <stop offset="0%" stop-color="#D09790"/>
+      <stop offset="100%" stop-color="#D09790" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_142" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-5871" fy="1443" fr="0" cx="-5871" cy="1443" r="203" gradientTransform="matrix(-0.1994,0,0,1,0,0)">
+      <stop offset="0%" stop-color="#FFD8BC"/>
+      <stop offset="100%" stop-color="#FFD8BC" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_143" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2245" fy="1414" fr="0" cx="-2245" cy="1414" r="231" gradientTransform="matrix(0.179,-0.5454,0.9502,0.3118,0,0)">
+      <stop offset="0%" stop-color="#A47463"/>
+      <stop offset="100%" stop-color="#A47463" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_144" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-878" fy="-313" fr="1867.1406" cx="-878" cy="-313" r="2475.0469" gradientTransform="matrix(0.3236,0.9462,-0.6476,0.2215,0,0)">
+      <stop offset="0%" stop-color="#F3C0A9"/>
+      <stop offset="100%" stop-color="#F3C0A9" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_145" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="987" fy="2854" fr="1.3645" cx="987" cy="2854" r="81" gradientTransform="matrix(-0.2743,0.9616,0.5503,0.157,0,0)">
+      <stop offset="0%" stop-color="#FDC9A8"/>
+      <stop offset="100%" stop-color="#FDC9A8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gradient_146" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1241" y1="1397" x2="1268.9878" y2="1393.8902">
+      <stop offset="0%" stop-color="#D1987A"/>
+      <stop offset="100%" stop-color="#D1987A" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_147" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1275" y1="1370" x2="1275" y2="1389">
+      <stop offset="0%" stop-color="#C57F82"/>
+      <stop offset="100%" stop-color="#C57F82" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_148" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="977" y1="1348" x2="986.7756" y2="1363.3616">
+      <stop offset="0%" stop-color="#D8A29E"/>
+      <stop offset="100%" stop-color="#D8A29E" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_149" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1054" fy="1921" fr="163.7523" cx="-1054" cy="1921" r="196.9352" gradientTransform="matrix(0.2656,-0.9641,0.6518,0.1796,0,0)">
+      <stop offset="0%" stop-color="#202020" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#444443"/>
+      <stop offset="100%" stop-color="#202020" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_150" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-1364" fy="1578" fr="159.4688" cx="-1364" cy="1578" r="189.2307" gradientTransform="matrix(0,-1,0.6857,0,0,0)">
+      <stop offset="0%" stop-color="#202020" stop-opacity="0"/>
+      <stop offset="38%" stop-color="#444443"/>
+      <stop offset="100%" stop-color="#202020" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gradient_151" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2352" fy="1079" fr="32.8821" cx="-2352" cy="1079" r="41" gradientTransform="matrix(0,-0.6287,1,0,0,0)">
+      <stop offset="0%" stop-color="#925C51"/>
+      <stop offset="100%" stop-color="#694B43"/>
+      <stop offset="100%" stop-color="#804D49"/>
+      <stop offset="100%" stop-color="#85534D"/>
+    </radialGradient>
+    <linearGradient id="gradient_152" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1072.018" y1="1480.9465" x2="1067" y2="1487">
+      <stop offset="0%" stop-color="#FFE6E2" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFE6E2"/>
+    </linearGradient>
+    <linearGradient id="gradient_153" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="1627" y1="1152" x2="1604.7297" y2="1138.4441">
+      <stop offset="0%" stop-color="#B4948D"/>
+      <stop offset="100%" stop-color="#B4948D" stop-opacity="0"/>
+    </linearGradient>
+    <radialGradient id="gradient_154" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="-2352" fy="942" fr="32.8821" cx="-2352" cy="942" r="41" gradientTransform="matrix(0,-0.6287,1,0,0,0)">
+      <stop offset="0%" stop-color="#925C51"/>
+      <stop offset="100%" stop-color="#694B43"/>
+      <stop offset="100%" stop-color="#804D49"/>
+      <stop offset="100%" stop-color="#85534D"/>
+    </radialGradient>
+    <linearGradient id="gradient_155" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="965" y1="1477" x2="955" y2="1471">
+      <stop offset="0%" stop-color="#B4948D"/>
+      <stop offset="100%" stop-color="#B4948D" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="gradient_156" spreadMethod="pad" gradientUnits="userSpaceOnUse" x1="936.3366" y1="1478.1588" x2="931" y2="1487">
+      <stop offset="0%" stop-color="#FFE6E2" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#FFE6E2"/>
+    </linearGradient>
+    <radialGradient id="gradient_157" spreadMethod="pad" gradientUnits="userSpaceOnUse" fx="1212" fy="4890" fr="24.1322" cx="1212" cy="4890" r="196.6393" gradientTransform="matrix(0.9972,0.0749,-0.0236,0.3147,0,0)">
+      <stop offset="0%" stop-color="#494446"/>
+      <stop offset="100%" stop-color="#200E25" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <clipPath id="clip_0">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(1,0,0,1,0,0)"/>
+  </clipPath>
+  <clipPath id="clip_1">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(-1,0,0,1,2815.126,11.975)"/>
+  </clipPath>
+  <clipPath id="clip_2">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(-0.9997,0,0,1,3608.592,0)"/>
+  </clipPath>
+  <clipPath id="clip_3">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2736,0,0,4.2736,-6293.58,-5584.0818)"/>
+  </clipPath>
+  <clipPath id="clip_4">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2736,0,0,4.2736,-7571.8675,-5584.0818)"/>
+  </clipPath>
+  <clipPath id="clip_5">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(6.3981,0,0,6.3981,-11727.9683,-8650.7686)"/>
+  </clipPath>
+  <clipPath id="clip_6">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(6.3981,0,0,6.3981,-9817.9064,-8650.7686)"/>
+  </clipPath>
+  <clipPath id="clip_7">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2736,-0.002,0.002,4.2736,-6308.2725,-5572.9387)"/>
+  </clipPath>
+  <clipPath id="clip_8">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(2.2904,0,0,2.2904,-2715.0079,-2221.158)"/>
+  </clipPath>
+  <clipPath id="clip_9">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(2.3137,0,0,2.3137,-2773.1244,-2227.0118)"/>
+  </clipPath>
+  <clipPath id="clip_10">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(2.3137,0,0,2.3137,-2772.8822,-2227.0167)"/>
+  </clipPath>
+  <clipPath id="clip_11">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2901,-0.0073,0.0073,4.2901,-6349.5786,-5595.5051)"/>
+  </clipPath>
+  <clipPath id="clip_12">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(1,0,0,1,-794.05,16.145)"/>
+  </clipPath>
+  <clipPath id="clip_13">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(-1,0,0,1,2004.367,0)"/>
+  </clipPath>
+  <clipPath id="clip_14">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(1,0,0,1,794.05,0)"/>
+  </clipPath>
+  <clipPath id="clip_15">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(-0.9997,0,0,1,2814.785,0)"/>
+  </clipPath>
+  <clipPath id="clip_16">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(1,0,0,1,793.978,-12.036)"/>
+  </clipPath>
+  <clipPath id="clip_17">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(1,0,0,1,794.05,-6.847)"/>
+  </clipPath>
+  <clipPath id="clip_18">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2736,0,0,4.2736,-2900.1058,-5653.0794)"/>
+  </clipPath>
+  <clipPath id="clip_19">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2736,0,0,4.2736,-4178.7052,-5653.0794)"/>
+  </clipPath>
+  <clipPath id="clip_20">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(-0.0004,-1.3457,1.3457,-0.0004,-1004.9955,2576.2688)"/>
+  </clipPath>
+  <clipPath id="clip_21">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(-0.0004,-1.3457,1.3457,-0.0004,-1005.1027,2174.5283)"/>
+  </clipPath>
+  <clipPath id="clip_22">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2736,-0.002,0.002,4.2736,-2914.8315,-5643.7905)"/>
+  </clipPath>
+  <clipPath id="clip_23">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(1.0146,0.0005,-0.0005,1.0146,250.0851,-43.9414)"/>
+  </clipPath>
+  <clipPath id="clip_24">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2736,0.0036,-0.0036,4.2736,-2894.5225,-5657.1063)"/>
+  </clipPath>
+  <clipPath id="clip_25">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.2789,-0.002,0.002,4.2789,-2917.4996,-5653.9125)"/>
+  </clipPath>
+  <clipPath id="clip_26">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(4.3421,0.002,-0.002,4.3421,-2929.4639,-5742.0274)"/>
+  </clipPath>
+  <clipPath id="clip_27">
+    <path d="M656,-287 v2050 h1517 v-2050 Z" transform="matrix(2.3047,0.0027,-0.0027,2.3047,-912.0886,-2254.1166)"/>
+  </clipPath>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_0)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_1)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_2)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_3)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_4)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_5)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_6)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_7)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_8)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_9)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_10)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_11)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_12)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2031,1399 q10,21 10,45 q0,22 -9,41 v0 q-4,10 -8,16 v0 q-17,26 -17,56 v0 q0,43 -30.5,73.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,7 q-31,44 -84,44 q-54,0 -85,-44 q-5,-7 -14,-7 q-1,0 -1.5,0 q-0.5,0 -1.5,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-73 v0 q0,-30 -16,-56 v0 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-72 q30,-30 72,-30 h269 q42,0 72,30 q30,30 30,72 q0,23 -10,44 q-4,7 0,14 Z M1645,1483 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,12 q1,1 1,1 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,4.5 q5,0.5 8,-3.5 q36,-52 100,-52 h101 q4,0 19.5,-6.5 q15.5,-6.5 16.5,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,10 -36,21.5 q-21,11.5 -49,11.5 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11.5 q-9.5,0.5 -11.5,38.5 l-37,74 v0 Z" fill="url(#gradient_13)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1449,522 q-6,-14 -17,-24 q-11,-10 -25,-15 h-15 q-27,-40 -48.5,-25 q-21.5,15 -23.5,44 q-1,7 -0.5,19 q0.5,12 3.5,19 q25,56 56.5,142.5 q31.5,86.5 61.5,175 q30,88.5 51,152.5 q11,34 49,54.5 q38,20.5 73,9.5 l24,-7 q-2,-7 -20.5,-66 q-18.5,-59 -47,-145 q-28.5,-86 -61,-176 q-32.5,-90 -60.5,-158 Z" fill="url(#gradient_14)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1449,522 q-6,-14 -17,-24 q-11,-10 -25,-15 h-15 q-27,-40 -48.5,-25 q-21.5,15 -23.5,44 q-1,7 -0.5,19 q0.5,12 3.5,19 q25,56 56.5,142.5 q31.5,86.5 61.5,175 q30,88.5 51,152.5 q11,34 49,54.5 q38,20.5 73,9.5 l24,-7 q-2,-7 -20.5,-66 q-18.5,-59 -47,-145 q-28.5,-86 -61,-176 q-32.5,-90 -60.5,-158 Z" fill="url(#gradient_15)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2045,495 q-5,-5 -13,-13 q-8,-8 -13,-12 q-9,-9 -5,-21 q3,-9 15.5,-11 q12.5,-2 26.5,2 l23,72 h-31 q4,-9 -3,-17 Z" fill="#D09581" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2085,403 q-11,-23 -35,-13 q-26,11 -18,37 q5,16 10.5,35 q5.5,19 8.5,35 q3,11 -8,15 q-12,4 -16,-7 l-9,-19 q-4,-9 -13.5,-12 q-9.5,-3 -17.5,3 q-10,8 -9,20 q5,45 11,122.5 q6,77.5 9.5,168.5 q3.5,91 0.5,179 h121 q8,-43 12.5,-115 q4.5,-72 3,-156 q-1.5,-84 -13.5,-162 q-12,-78 -37,-131 Z" fill="#FFCBB5" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2085,403 q-11,-23 -35,-13 q-26,11 -18,37 q5,16 10.5,35 q5.5,19 8.5,35 q3,11 -8,15 q-12,4 -16,-7 l-9,-19 q-4,-9 -13.5,-12 q-9.5,-3 -17.5,3 q-10,8 -9,20 q5,45 11,122.5 q6,77.5 9.5,168.5 q3.5,91 0.5,179 h121 q8,-43 12.5,-115 q4.5,-72 3,-156 q-1.5,-84 -13.5,-162 q-12,-78 -37,-131 Z" fill="url(#gradient_16)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2085,403 q-11,-23 -35,-13 q-26,11 -18,37 q5,16 10.5,35 q5.5,19 8.5,35 q3,11 -8,15 q-12,4 -16,-7 l-9,-19 q-4,-9 -13.5,-12 q-9.5,-3 -17.5,3 q-10,8 -9,20 q5,45 11,122.5 q6,77.5 9.5,168.5 q3.5,91 0.5,179 h121 q8,-43 12.5,-115 q4.5,-72 3,-156 q-1.5,-84 -13.5,-162 q-12,-78 -37,-131 Z" fill="url(#gradient_17)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M2085,403 q-11,-23 -35,-13 q-26,11 -18,37 q5,16 10.5,35 q5.5,19 8.5,35 q3,11 -8,15 q-12,4 -16,-7 l-9,-19 q-4,-9 -13.5,-12 q-9.5,-3 -17.5,3 q-10,8 -9,20 q5,45 11,122.5 q6,77.5 9.5,168.5 q3.5,91 0.5,179 h121 q8,-43 12.5,-115 q4.5,-72 3,-156 q-1.5,-84 -13.5,-162 q-12,-78 -37,-131 Z" fill="url(#gradient_18)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1467,964 q-2,-9 7,-9 h229 v284 q-76,-26 -142.5,-90 q-66.5,-64 -93.5,-185 Z" fill="#62459D" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1467,964 q-2,-9 7,-9 h229 v284 q-76,-26 -142.5,-90 q-66.5,-64 -93.5,-185 Z" fill="url(#gradient_19)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1467,964 q-2,-9 7,-9 h229 v284 q-76,-26 -142.5,-90 q-66.5,-64 -93.5,-185 Z" fill="url(#gradient_20)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1467,964 q-2,-9 7,-9 h229 v284 q-76,-26 -142.5,-90 q-66.5,-64 -93.5,-185 Z" fill="url(#gradient_21)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="#957FC5" transform="matrix(-1,0,0,-1,2815.126,1487.975)" clip-path="url(#clip_1)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="url(#gradient_22)" transform="matrix(-1,0,0,-1,2815.126,1487.975)" clip-path="url(#clip_1)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="url(#gradient_23)" transform="matrix(-1,0,0,-1,2815.126,1487.975)" clip-path="url(#clip_1)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="#756983" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_24)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_25)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_26)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_27)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_28)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_29)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_30)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_31)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_32)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1589,722 h431 l-35,-898 l-144,6 l-18,681 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_33)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1548,-261 q0,19 18,32 q13,8 33,27 q20,19 26,38 h144 v-123 h-221 v26 Z" fill="#5D4480" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1548,-261 q0,19 18,32 q13,8 33,27 q20,19 26,38 h144 v-123 h-221 v26 Z" fill="url(#gradient_34)" transform="matrix(-1.0003,0,0,-1,3609.6933,1476)" clip-path="url(#clip_2)"/>
+  <path d="M1548,-261 q0,19 18,32 q13,8 33,27 q20,19 26,38 h144 v-123 h-221 v26 Z" fill="url(#gradient_35)" transform="matrix(-1.0003,0,0,-1,3609.6933,1476)" clip-path="url(#clip_2)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_36)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_37)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_38)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_39)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_40)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_41)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_42)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1742,1345 v-98 q0,-26 18.5,-44.5 q18.5,-18.5 44.5,-18.5 q26,0 44,18.5 q18,18.5 18,44.5 v98 h-125 Z" fill="url(#gradient_43)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="url(#gradient_44)" transform="matrix(0.234,0,0,-0.234,1472.657,169.361)" clip-path="url(#clip_3)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="url(#gradient_45)" transform="matrix(0.234,0,0,-0.234,1771.768,169.361)" clip-path="url(#clip_4)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="url(#gradient_46)" transform="matrix(0.234,0,0,-0.234,1771.768,169.361)" clip-path="url(#clip_4)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="#F6BCA5" transform="matrix(0.1563,0,0,-0.1563,1833.0319,123.9214)" clip-path="url(#clip_5)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="url(#gradient_47)" transform="matrix(0.1563,0,0,-0.1563,1833.0319,123.9214)" clip-path="url(#clip_5)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="#C58C80" transform="matrix(0.1563,0,0,-0.1563,1534.4973,123.9214)" clip-path="url(#clip_6)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="url(#gradient_48)" transform="matrix(0.1563,0,0,-0.1563,1534.4973,123.9214)" clip-path="url(#clip_6)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_49)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_50)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_51)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_52)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_53)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_54)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_55)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_56)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_57)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_58)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_59)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_60)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_61)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_62)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_63)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_64)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_65)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_66)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_67)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_68)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_69)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_70)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_71)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_72)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1645,1483 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,4 -8,3.5 q-5,-0.5 -7,-4.5 l-2,-6 q-11,-27 -38,-39 q0,0 -2,-1 q0,0 -1,-1 q-6,-2 -15.5,-12 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_73)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1353,623 q12,38 41.5,38 q29.5,0 41.5,-38 l71,-229 q11,-34 -11,-64 q-22,-30 -59,-30 h-105 q-38,0 -59.5,29.5 q-21.5,29.5 -10.5,64.5 l91,229 Z" fill="#C28178" transform="matrix(0.234,-0.0001,-0.0001,-0.234,1475.4997,171.2946)" clip-path="url(#clip_7)"/>
+  <path d="M1353,623 q12,38 41.5,38 q29.5,0 41.5,-38 l71,-229 q11,-34 -11,-64 q-22,-30 -59,-30 h-105 q-38,0 -59.5,29.5 q-21.5,29.5 -10.5,64.5 l91,229 Z" fill="url(#gradient_74)" transform="matrix(0.234,-0.0001,-0.0001,-0.234,1475.4997,171.2946)" clip-path="url(#clip_7)"/>
+  <path d="M1793,1455 q2,9 11.5,9 q9.5,0 12.5,-9 l16,-54 q3,-8 -2,-15 q-5,-7 -14,-7 h-25 q-8,0 -13.5,7 q-5.5,7 -2.5,15 l17,54 Z" fill="#EFB696" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1793,1455 q2,9 11.5,9 q9.5,0 12.5,-9 l16,-54 q3,-8 -2,-15 q-5,-7 -14,-7 h-25 q-8,0 -13.5,7 q-5.5,7 -2.5,15 l17,54 Z" fill="url(#gradient_75)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1793,1455 q2,9 11.5,9 q9.5,0 12.5,-9 l16,-54 q3,-8 -2,-15 q-5,-7 -14,-7 h-25 q-8,0 -13.5,7 q-5.5,7 -2.5,15 l17,54 Z" fill="url(#gradient_76)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1793,1455 q2,9 11.5,9 q9.5,0 12.5,-9 l16,-54 q3,-8 -2,-15 q-5,-7 -14,-7 h-25 q-8,0 -13.5,7 q-5.5,7 -2.5,15 l17,54 Z" fill="url(#gradient_77)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1860,1367 q-6,6 -14,2 v0 q-19,-10 -41,-10 q-23,0 -42,10 v0 q-8,5 -14,-2 q-7,-7 -2,-15 q21,-31 58,-31 q37,0 57,31 q5,8 -2,15 Z" fill="url(#gradient_78)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1805,1352 q24,0 44,11 q4,2 6.5,-1 q2.5,-3 0.5,-6 q-18,-28 -51,-28 q-34,0 -51,28 q-3,3 0,6 q3,3 6,1 q20,-11 45,-11 Z" fill="#88014F" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1501,1126 q38,-11 76,-16 q38,-5 73,-16 l40,23 q12,5 12.5,18 q0.5,13 -13.5,25 q-33,26 -78,26 q-47,0 -71.5,-17.5 q-24.5,-17.5 -38.5,-42.5 Z" fill="#635D5F" transform="matrix(0.4366,0,0,-0.4366,1185.3717,506.243)" clip-path="url(#clip_8)"/>
+  <path d="M1769,1461 q-17,-5 -33.5,-7 q-16.5,-2 -32.5,-7 l-17,10 q-14,7 1,19 q14,12 33,12 q21,0 31.5,-8 q10.5,-8 17.5,-19 Z" fill="#635D5F" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1698,1499 v1 q1,0 3,1 q6,3 11,5 q18,5 34,2 q8,-1 10,7 q1,9 -7,10 q-12,2 -23,0.5 q-11,-1.5 -19,-3.5 q-7,-3 -13,-6 q-1,0 -4,-1 l-1,-1 v0 v0 q-7,-5 -3,-12 q4,-7 12,-3 v0 Z" fill="#1E1E1E" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1698,1499 v1 q1,0 3,1 q6,3 11,5 q18,5 34,2 q8,-1 10,7 q1,9 -7,10 q-12,2 -23,0.5 q-11,-1.5 -19,-3.5 q-7,-3 -13,-6 q-1,0 -4,-1 l-1,-1 v0 v0 q-7,-5 -3,-12 q4,-7 12,-3 v0 Z" fill="url(#gradient_79)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1922,1514 q0,0 -0.5,-1 q-0.5,-1 -3.5,-6 l4,7 v0 v0 v0 h-1 q0,0 0,0 q0,0 -1,1 q-2,1 -3,1 q-6,3 -13,6 q-8,2 -19,3.5 q-11,1.5 -23,-0.5 q-8,-1 -7,-10 q2,-8 10,-7 q16,3 34,-2 q5,-2 11,-5 q1,-1 2,-1 q1,0 1,-1 v0 v0 q7,-4 12,3 q4,7 -3,12 Z" fill="#1E1E1E" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1922,1514 q0,0 -0.5,-1 q-0.5,-1 -3.5,-6 l4,7 v0 v0 v0 h-1 q0,0 0,0 q0,0 -1,1 q-2,1 -3,1 q-6,3 -13,6 q-8,2 -19,3.5 q-11,1.5 -23,-0.5 q-8,-1 -7,-10 q2,-8 10,-7 q16,3 34,-2 q5,-2 11,-5 q1,-1 2,-1 q1,0 1,-1 v0 v0 q7,-4 12,3 q4,7 -3,12 Z" fill="url(#gradient_80)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1880,1486 q-36,0 -43,-36 q-2,-8 7,-8 h70 q11,0 8,11 q-8,33 -42,33 Z" fill="#FFFFFF" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1873,1477 q-28,0 -28,-28 q0,-3 1,-7 h54 q1,3 1,7 q0,28 -28,28 Z" fill="url(#gradient_81)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1524,1126 q0,-9 4,-17 h66 q4,8 4,17 q0,16 -10.5,26.5 q-10.5,10.5 -26.5,10.5 q-15,0 -26,-10.5 q-11,-10.5 -11,-26.5 Z" fill="#000000" transform="matrix(0.4322,0,0,-0.4322,1198.5588,513.4739)" clip-path="url(#clip_9)"/>
+  <path d="M1871,1471 q-3,5 -12,-1 q-9,-7 -5,-11 q2,-3 10,3 q9,7 7,9 Z" fill="url(#gradient_82)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1898,1453 l-12,-2 l-3,8 l8,8 q6,-5 7,-14 Z" fill="url(#gradient_83)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1729,1486 q37,0 43,-36 q2,-8 -7,-8 h-3 l-27,6 l-26,-6 h-14 q-11,0 -8,11 q8,33 42,33 Z" fill="#FFFFFF" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1736,1477 q28,0 28,-28 q0,-3 -1,-7 h-54 q-1,4 -1,7 q0,28 28,28 Z" fill="url(#gradient_84)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1281,1126 q0,-8 -5,-17 h-66 q-4,8 -4,17 q0,16 11,26.5 q11,10.5 27,10.5 q15,0 26,-10.5 q11,-10.5 11,-26.5 Z" fill="#000000" transform="matrix(0.4322,0,0,-0.4322,1198.4541,513.4718)" clip-path="url(#clip_10)"/>
+  <path d="M1218,624 l-55,-14 l-24,49 l39,37 q6,-6 23,-24.5 q17,-18.5 17,-47.5 Z" fill="url(#gradient_85)" transform="matrix(0.2331,-0.0004,-0.0004,-0.2331,1477.8241,169.2064)" clip-path="url(#clip_11)"/>
+  <path d="M1738,1471 q-3,6 -14,0 q-10,-6 -7,-11 q3,-6 13,0 q11,6 8,11 Z" fill="url(#gradient_86)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M992,1705 q40,-9 80.5,-23 q40.5,-14 70,-46.5 q29.5,-32.5 36.5,-95.5 q-3,8 -12.5,20 q-9.5,12 -46.5,8 q-42,-5 -79.5,-5 q-37.5,0 -70,21 q-32.5,21 -56.5,77 q3,10 27,30 q24,20 51,14 Z" fill="#2A2A2A" transform="matrix(1,0,0,-1,794.05,1492.145)" clip-path="url(#clip_12)"/>
+  <path d="M992,1705 q40,-9 80.5,-23 q40.5,-14 70,-46.5 q29.5,-32.5 36.5,-95.5 q-3,8 -12.5,20 q-9.5,12 -46.5,8 q-42,-5 -79.5,-5 q-37.5,0 -70,21 q-32.5,21 -56.5,77 q3,10 27,30 q24,20 51,14 Z" fill="url(#gradient_87)" transform="matrix(1,0,0,-1,794.05,1492.145)" clip-path="url(#clip_12)"/>
+  <path d="M992,1705 q40,-9 80.5,-23 q40.5,-14 70,-46.5 q29.5,-32.5 36.5,-95.5 q-3,8 -12.5,20 q-9.5,12 -46.5,8 q-42,-5 -79.5,-5 q-37.5,0 -70,21 q-32.5,21 -56.5,77 q3,10 27,30 q24,20 51,14 Z" fill="url(#gradient_88)" transform="matrix(1,0,0,-1,794.05,1492.145)" clip-path="url(#clip_12)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_89)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_90)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_91)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_92)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_93)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_94)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_95)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_96)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_97)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_98)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_99)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_100)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_101)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1236,1415 q11,21 11,45 q0,22 -9,41 v0 q-4,10 -8,16 l-1,1 q-16,25 -16,55 v1 q0,42 -30.5,72.5 q-30.5,30.5 -73.5,30.5 q-9,0 -14,8 q-31,43 -84,43 q-54,0 -85,-43 q-5,-8 -14,-8 q-2,0 -3,0 q-42,-1 -71.5,-31 q-29.5,-30 -29.5,-72 v-1 q0,-30 -16,-55 v-1 q-18,-26 -18,-57 q0,-23 11,-45 q3,-7 0,-14 q-11,-21 -11,-44 q0,-42 30,-71.5 q30,-29.5 72,-29.5 h269 q42,0 72,29.5 q30,29.5 30,71.5 q0,23 -11,44 q-3,7 0,14 Z M851,1499 v9 l-1,9 q1,23 10.5,33 q9.5,10 15.5,13 q-1,-1 1,0 q2,1 2,1 q27,12 37,39 l3,6 q2,4 7,5 q5,1 8,-4 q35,-52 100,-52 h101 q4,0 19,-6.5 q15,-6.5 17,-35.5 l-36,-101 q-2,-36 -11.5,-36 q-9.5,0 -27.5,13 q-15,11 -36,22 q-21,11 -49,11 q-27,0 -47.5,-9.5 q-20.5,-9.5 -34.5,-17.5 q-20,-12 -29.5,-11 q-9.5,1 -11.5,38 l-37,74 v0 Z" fill="url(#gradient_102)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1332,512 q2,-7 8,-18 q6,-11 17,-11 q18,0 23,10 q2,-7 8.5,-17.5 q6.5,-10.5 13.5,-14.5 q8,-4 20.5,-2.5 q12.5,1.5 20.5,18.5 q19,37 7,76 q-3,8 -20,56.5 q-17,48.5 -40.5,117 q-23.5,68.5 -47.5,138.5 q-24,70 -41,121 h-124 l6,-58 l149,-416 Z" fill="#DFA79C" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1332,512 q2,-7 8,-18 q6,-11 17,-11 q18,0 23,10 q2,-7 8.5,-17.5 q6.5,-10.5 13.5,-14.5 q8,-4 20.5,-2.5 q12.5,1.5 20.5,18.5 q19,37 7,76 q-3,8 -20,56.5 q-17,48.5 -40.5,117 q-23.5,68.5 -47.5,138.5 q-24,70 -41,121 h-124 l6,-58 l149,-416 Z" fill="url(#gradient_103)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1332,512 q2,-7 8,-18 q6,-11 17,-11 q18,0 23,10 q2,-7 8.5,-17.5 q6.5,-10.5 13.5,-14.5 q8,-4 20.5,-2.5 q12.5,1.5 20.5,18.5 q19,37 7,76 q-3,8 -20,56.5 q-17,48.5 -40.5,117 q-23.5,68.5 -47.5,138.5 q-24,70 -41,121 h-124 l6,-58 l149,-416 Z" fill="url(#gradient_104)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1332,512 q2,-7 8,-18 q6,-11 17,-11 q18,0 23,10 q2,-7 8.5,-17.5 q6.5,-10.5 13.5,-14.5 q8,-4 20.5,-2.5 q12.5,1.5 20.5,18.5 q19,37 7,76 q-3,8 -20,56.5 q-17,48.5 -40.5,117 q-23.5,68.5 -47.5,138.5 q-24,70 -41,121 h-124 l6,-58 l149,-416 Z" fill="url(#gradient_105)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1332,512 q2,-7 8,-18 q6,-11 17,-11 q18,0 23,10 q2,-7 8.5,-17.5 q6.5,-10.5 13.5,-14.5 q8,-4 20.5,-2.5 q12.5,1.5 20.5,18.5 q19,37 7,76 q-3,8 -20,56.5 q-17,48.5 -40.5,117 q-23.5,68.5 -47.5,138.5 q-24,70 -41,121 h-124 l6,-58 l149,-416 Z" fill="url(#gradient_106)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1332,512 q2,-7 8,-18 q6,-11 17,-11 q18,0 23,10 q2,-7 8.5,-17.5 q6.5,-10.5 13.5,-14.5 q8,-4 20.5,-2.5 q12.5,1.5 20.5,18.5 q19,37 7,76 q-3,8 -20,56.5 q-17,48.5 -40.5,117 q-23.5,68.5 -47.5,138.5 q-24,70 -41,121 h-124 l6,-58 l149,-416 Z" fill="url(#gradient_107)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M770,507 q5,-5 13,-13 q8,-8 13,-12 q9,-9 5,-21 q-2,-9 -15,-11 q-13,-2 -27,2 l-23,72 h31 q-4,-9 3,-17 Z" fill="#A46C5B" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M730,415 q11,-23 35,-13 q26,11 18,37 q-5,16 -10.5,35 q-5.5,19 -8.5,35 q-3,11 8,15 q12,4 16,-7 l9,-19 q4,-9 13.5,-12 q9.5,-3 18.5,3 q4,4 2,9.5 q-2,5.5 -2,10.5 q-5,46 -9,123 q-4,77 -5.5,168 q-1.5,91 1.5,179 h-121 q-7,-43 -12,-115 q-5,-72 -3,-156 q2,-84 13.5,-162 q11.5,-78 36.5,-131 Z" fill="#DAA292" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M730,415 q11,-23 35,-13 q26,11 18,37 q-5,16 -10.5,35 q-5.5,19 -8.5,35 q-3,11 8,15 q12,4 16,-7 l9,-19 q4,-9 13.5,-12 q9.5,-3 18.5,3 q4,4 2,9.5 q-2,5.5 -2,10.5 q-5,46 -9,123 q-4,77 -5.5,168 q-1.5,91 1.5,179 h-121 q-7,-43 -12,-115 q-5,-72 -3,-156 q2,-84 13.5,-162 q11.5,-78 36.5,-131 Z" fill="url(#gradient_108)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="#62459D" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="url(#gradient_109)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="url(#gradient_110)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="url(#gradient_111)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="#957FC5" transform="matrix(-1,0,0,-1,2004.367,1476)" clip-path="url(#clip_13)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="url(#gradient_22)" transform="matrix(-1,0,0,-1,2004.367,1476)" clip-path="url(#clip_13)"/>
+  <path d="M689,975 q-2,-8 7,-8 h211 v284 q-76,-26 -134,-90 q-58,-64 -84,-186 Z" fill="url(#gradient_23)" transform="matrix(-1,0,0,-1,2004.367,1476)" clip-path="url(#clip_13)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="#756983" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_112)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_113)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_114)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_115)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_116)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_117)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_118)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_119)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_120)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M795,734 h431 l-35,-898 h-144 l-18,687 q0,16 -3.5,39 q-3.5,23 -14.5,23 q-13,0 -16,-22 q-3,-22 -3,-40 l-17,-687 h-145 l-35,898 Z" fill="url(#gradient_121)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1548,-261 q0,19 18,32 q13,8 33,27 q20,19 26,38 h144 v-123 h-221 v26 Z" fill="#5D4480" transform="matrix(1,0,0,-1,-794.05,1476)" clip-path="url(#clip_14)"/>
+  <path d="M1548,-261 q0,19 18,32 q13,8 33,27 q20,19 26,38 h144 v-123 h-221 v26 Z" fill="url(#gradient_34)" transform="matrix(-1.0003,0,0,-1,2815.644,1476)" clip-path="url(#clip_15)"/>
+  <path d="M1548,-261 q0,19 18,32 q13,8 33,27 q20,19 26,38 h144 v-123 h-221 v26 Z" fill="url(#gradient_35)" transform="matrix(-1.0003,0,0,-1,2815.644,1476)" clip-path="url(#clip_15)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_36)" transform="matrix(1,0,0,-1,-793.978,1463.964)" clip-path="url(#clip_16)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_37)" transform="matrix(1,0,0,-1,-793.978,1463.964)" clip-path="url(#clip_16)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_38)" transform="matrix(1,0,0,-1,-793.978,1463.964)" clip-path="url(#clip_16)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_39)" transform="matrix(1,0,0,-1,-793.978,1463.964)" clip-path="url(#clip_16)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_40)" transform="matrix(1,0,0,-1,-793.978,1463.964)" clip-path="url(#clip_16)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_41)" transform="matrix(1,0,0,-1,-793.978,1463.964)" clip-path="url(#clip_16)"/>
+  <path d="M1584,1045 v-320 q0,-7 7,-7 h427 q7,0 7,7 v320 q0,92 -64.5,156.5 q-64.5,64.5 -155.5,64.5 q-92,0 -156.5,-64.5 q-64.5,-64.5 -64.5,-156.5 Z" fill="url(#gradient_42)" transform="matrix(1,0,0,-1,-793.978,1463.964)" clip-path="url(#clip_16)"/>
+  <path d="M948,1356 v-97 q0,-26 18.5,-44.5 q18.5,-18.5 44.5,-18.5 q26,0 44,18.5 q18,18.5 18,44.5 v97 h-125 Z" fill="url(#gradient_122)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1742,1345 v-98 q0,-26 18.5,-44.5 q18.5,-18.5 44.5,-18.5 q26,0 44,18.5 q18,18.5 18,44.5 v98 h-125 Z" fill="url(#gradient_43)" transform="matrix(1,0,0,-1,-794.05,1469.153)" clip-path="url(#clip_17)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="url(#gradient_123)" transform="matrix(0.234,0,0,-0.234,678.606,153.216)" clip-path="url(#clip_18)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="url(#gradient_124)" transform="matrix(0.234,0,0,-0.234,977.79,153.216)" clip-path="url(#clip_19)"/>
+  <path d="M789,369 q-90,0 -153,63 q-63,63 -63,153 q0,90 63,153 q63,63 153,63 q89,0 152.5,-63 q63.5,-63 63.5,-153 q0,-90 -63.5,-153 q-63.5,-63 -152.5,-63 Z" fill="url(#gradient_125)" transform="matrix(0.234,0,0,-0.234,977.79,153.216)" clip-path="url(#clip_19)"/>
+  <path d="M914,1012 q0,18 13,31.5 q13,13.5 32,13.5 q19,0 32,-13.5 q13,-13.5 13,-31.5 q0,-19 -13,-32.5 q-13,-13.5 -32,-13.5 q-19,0 -32,13.5 q-13,13.5 -13,32.5 Z" fill="#E5AA8B" transform="matrix(-0.0002,-0.7431,-0.7431,0.0002,1914.2338,728.6738)" clip-path="url(#clip_20)"/>
+  <path d="M914,1012 q0,18 13,31.5 q13,13.5 32,13.5 q19,0 32,-13.5 q13,-13.5 13,-31.5 q0,-19 -13,-32.5 q-13,-13.5 -32,-13.5 q-19,0 -32,13.5 q-13,13.5 -13,32.5 Z" fill="url(#gradient_126)" transform="matrix(-0.0002,-0.7431,-0.7431,0.0002,1914.2338,728.6738)" clip-path="url(#clip_20)"/>
+  <path d="M914,1012 q0,18 13,31.5 q13,13.5 32,13.5 q19,0 32,-13.5 q13,-13.5 13,-31.5 q0,-19 -13,-32.5 q-13,-13.5 -32,-13.5 q-19,0 -32,13.5 q-13,13.5 -13,32.5 Z" fill="#B47A6C" transform="matrix(-0.0002,-0.7431,-0.7431,0.0002,1615.6992,728.6738)" clip-path="url(#clip_21)"/>
+  <path d="M914,1012 q0,18 13,31.5 q13,13.5 32,13.5 q19,0 32,-13.5 q13,-13.5 13,-31.5 q0,-19 -13,-32.5 q-13,-13.5 -32,-13.5 q-19,0 -32,13.5 q-13,13.5 -13,32.5 Z" fill="url(#gradient_127)" transform="matrix(-0.0002,-0.7431,-0.7431,0.0002,1615.6992,728.6738)" clip-path="url(#clip_21)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_128)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_129)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_130)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_131)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_132)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_133)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_134)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_135)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_136)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_137)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_138)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_139)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_140)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_141)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_142)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M851,1499 l3,-80 q3,-66 48,-106.5 q45,-40.5 108,-40.5 q63,0 108.5,40.5 q45.5,40.5 48.5,106.5 l4,97 q-1,29 -16.5,35.5 q-15.5,6.5 -19.5,6.5 h-101 q-65,0 -100,52 q-3,5 -8,4 q-5,-1 -7,-5 l-3,-6 q-10,-27 -37,-39 q0,0 -2,-1 q-2,0 -1,0 q-6,-3 -15.5,-13 q-9.5,-10 -10.5,-33 l1,-9 v-9 v0 Z" fill="url(#gradient_143)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1353,623 q12,38 41.5,38 q29.5,0 41.5,-38 l71,-229 q11,-34 -11,-64 q-22,-30 -59,-30 h-105 q-38,0 -59.5,29.5 q-21.5,29.5 -10.5,64.5 l91,229 Z" fill="#C28178" transform="matrix(0.234,-0.0001,-0.0001,-0.234,681.4489,155.0782)" clip-path="url(#clip_22)"/>
+  <path d="M1353,623 q12,38 41.5,38 q29.5,0 41.5,-38 l71,-229 q11,-34 -11,-64 q-22,-30 -59,-30 h-105 q-38,0 -59.5,29.5 q-21.5,29.5 -10.5,64.5 l91,229 Z" fill="url(#gradient_144)" transform="matrix(0.234,-0.0001,-0.0001,-0.234,681.4489,155.0782)" clip-path="url(#clip_22)"/>
+  <path d="M1262,1449 q3,9 12.5,9 q9.5,0 12.5,-9 l17,-54 q2,-8 -3,-15 q-5,-7 -14,-7 h-25 q-9,0 -14,7 q-5,7 -2,15 l16,54 Z" fill="#EFB696" transform="matrix(0.9856,0.0005,0.0005,-0.9856,-246.4607,1432.5656)" clip-path="url(#clip_23)"/>
+  <path d="M1262,1449 q3,9 12.5,9 q9.5,0 12.5,-9 l17,-54 q2,-8 -3,-15 q-5,-7 -14,-7 h-25 q-9,0 -14,7 q-5,7 -2,15 l16,54 Z" fill="url(#gradient_145)" transform="matrix(0.9856,0.0005,0.0005,-0.9856,-246.4607,1432.5656)" clip-path="url(#clip_23)"/>
+  <path d="M1262,1449 q3,9 12.5,9 q9.5,0 12.5,-9 l17,-54 q2,-8 -3,-15 q-5,-7 -14,-7 h-25 q-9,0 -14,7 q-5,7 -2,15 l16,54 Z" fill="url(#gradient_146)" transform="matrix(0.9856,0.0005,0.0005,-0.9856,-246.4607,1432.5656)" clip-path="url(#clip_23)"/>
+  <path d="M1262,1449 q3,9 12.5,9 q9.5,0 12.5,-9 l17,-54 q2,-8 -3,-15 q-5,-7 -14,-7 h-25 q-9,0 -14,7 q-5,7 -2,15 l16,54 Z" fill="url(#gradient_147)" transform="matrix(0.9856,0.0005,0.0005,-0.9856,-246.4607,1432.5656)" clip-path="url(#clip_23)"/>
+  <path d="M1066,1383 q-6,7 -14,2 v0 q-19,-10 -41,-10 q-23,0 -42,10 v0 q-8,5 -14,-2 q-7,-7 -2,-15 q21,-31 58,-31 q37,0 57,31 q5,8 -2,15 Z" fill="url(#gradient_148)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1011,1368 q24,0 44,11 q4,2 6.5,-1 q2.5,-3 0.5,-6 q-18,-28 -51,-28 q-33,0 -52,28 q-2,3 1,6 q3,3 6,1 q20,-11 45,-11 Z" fill="#88014E" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1572,662 q71,-22 142.5,-31 q71.5,-9 136.5,-30 l75,43 q21,10 22.5,34 q1.5,24 -25.5,46 q-33,27 -69.5,38.5 q-36.5,11.5 -75.5,11.5 q-87,0 -133,-32.5 q-46,-32.5 -73,-79.5 Z" fill="#635D5F" transform="matrix(0.234,0.0002,0.0002,-0.234,678.4217,152.8479)" clip-path="url(#clip_24)"/>
+  <path d="M1255,667 q-71,-21 -142,-30 q-71,-9 -137,-30 l-75,42 q-21,11 -22.5,35 q-1.5,24 26.5,46 q32,26 68.5,37.5 q36.5,11.5 75.5,11.5 q87,0 133.5,-32.5 q46.5,-32.5 72.5,-79.5 Z" fill="#635D5F" transform="matrix(0.2337,-0.0001,-0.0001,-0.2337,681.2263,154.3486)" clip-path="url(#clip_25)"/>
+  <path d="M904,1516 v0 q2,1 3,1 q5,3 11,5 q18,5 34,3 q8,-2 9,6 q2,9 -6,10 q-12,2 -23,0.5 q-11,-1.5 -19,-3.5 q-7,-2 -13,-5 q-3,-2 -4,-2 l-1,-1 v0 v0 v0 v0 q-7,-4 -3,-12 q4,-7 12,-2 q0,0 0,0 q0,0 0,0 v0 Z" fill="#1E1E1E" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M904,1516 v0 q2,1 3,1 q5,3 11,5 q18,5 34,3 q8,-2 9,6 q2,9 -6,10 q-12,2 -23,0.5 q-11,-1.5 -19,-3.5 q-7,-2 -13,-5 q-3,-2 -4,-2 l-1,-1 v0 v0 v0 v0 q-7,-4 -3,-12 q4,-7 12,-2 q0,0 0,0 q0,0 0,0 v0 Z" fill="url(#gradient_149)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1128,1530 q0,0 -0.5,-1 q-0.5,-1 -3.5,-6 l4,7 v0 v0 v0 h-1 q0,1 -1,1 q1,0 -3,2 q-6,3 -13,5 q-8,2 -19,3.5 q-11,1.5 -23,-0.5 q-8,-1 -7,-10 q2,-8 10,-6 q16,2 34,-3 q6,-2 11,-5 q1,0 2,-1 q1,0 1,0 q0,0 0,0 v0 v0 q7,-5 12,2 q4,8 -3,12 Z" fill="#1E1E1E" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1128,1530 q0,0 -0.5,-1 q-0.5,-1 -3.5,-6 l4,7 v0 v0 v0 h-1 q0,1 -1,1 q1,0 -3,2 q-6,3 -13,5 q-8,2 -19,3.5 q-11,1.5 -23,-0.5 q-8,-1 -7,-10 q2,-8 10,-6 q16,2 34,-3 q6,-2 11,-5 q1,0 2,-1 q1,0 1,0 q0,0 0,0 v0 v0 q7,-5 12,2 q4,8 -3,12 Z" fill="url(#gradient_150)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1086,1502 q-36,0 -43,-35 q-2,-9 7,-9 h70 q11,0 8,11 q-8,33 -42,33 Z" fill="#FFFFFF" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1079,1493 q-28,0 -28,-28 q0,-3 1,-7 h54 q1,4 1,7 q0,28 -28,28 Z" fill="url(#gradient_151)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1684,624 q0,-18 8,-33 h124 q8,15 8,33 q0,29 -20.5,49 q-20.5,20 -49.5,20 q-29,0 -49.5,-20 q-20.5,-20 -20.5,-49 Z" fill="#000000" transform="matrix(0.2303,0.0001,0.0001,-0.2303,675.2715,153.9188)" clip-path="url(#clip_26)"/>
+  <path d="M1077,1488 q-3,4 -12,-2 q-9,-7 -5,-11 q2,-3 10,3 q9,7 7,10 Z" fill="url(#gradient_152)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M1629,1135 l-27,-4 l-9,17 l19,20 q4,-3 9.5,-12 q5.5,-9 7.5,-21 Z" fill="url(#gradient_153)" transform="matrix(0.4339,0.0005,0.0005,-0.4339,396.8893,498.4005)" clip-path="url(#clip_27)"/>
+  <path d="M935,1502 q37,0 44,-35 q1,-9 -8,-9 h-70 q-11,0 -8,11 q8,33 42,33 Z" fill="#FFFFFF" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M942,1493 q28,0 28,-28 q0,-3 -1,-7 h-54 q-1,4 -1,7 q0,28 28,28 Z" fill="url(#gradient_154)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M958,1465 q0,-3 -2,-7 h-28 q-2,4 -2,7 q0,17 16,17 q16,0 16,-17 Z" fill="#000000" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M967,1469 l-12,-3 l-6,11 l9,9 q2,-2 5.5,-6 q3.5,-4 3.5,-11 Z" fill="url(#gradient_155)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M944,1487 q-3,6 -13,0 q-11,-6 -8,-11 q2,-6 13,0 q11,6 8,11 Z" fill="url(#gradient_156)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M992,1705 q40,-9 80.5,-23 q40.5,-14 70,-46.5 q29.5,-32.5 36.5,-95.5 q-3,8 -12.5,20 q-9.5,12 -46.5,8 q-42,-5 -79.5,-5 q-37.5,0 -70,21 q-32.5,21 -56.5,77 q3,10 27,30 q24,20 51,14 Z" fill="#2A2A2A" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M992,1705 q40,-9 80.5,-23 q40.5,-14 70,-46.5 q29.5,-32.5 36.5,-95.5 q-3,8 -12.5,20 q-9.5,12 -46.5,8 q-42,-5 -79.5,-5 q-37.5,0 -70,21 q-32.5,21 -56.5,77 q3,10 27,30 q24,20 51,14 Z" fill="url(#gradient_87)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M992,1705 q40,-9 80.5,-23 q40.5,-14 70,-46.5 q29.5,-32.5 36.5,-95.5 q-3,8 -12.5,20 q-9.5,12 -46.5,8 q-42,-5 -79.5,-5 q-37.5,0 -70,21 q-32.5,21 -56.5,77 q3,10 27,30 q24,20 51,14 Z" fill="url(#gradient_88)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
+  <path d="M992,1705 q40,-9 80.5,-23 q40.5,-14 70,-46.5 q29.5,-32.5 36.5,-95.5 q-3,8 -12.5,20 q-9.5,12 -46.5,8 q-42,-5 -79.5,-5 q-37.5,0 -70,21 q-32.5,21 -56.5,77 q3,10 27,30 q24,20 51,14 Z" fill="url(#gradient_157)" transform="matrix(1,0,0,-1,0,1476)" clip-path="url(#clip_0)"/>
 </svg>
