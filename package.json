@@ -1,6 +1,6 @@
 {
   "name": "emoji-sprites",
-  "version": "0.1.2",
+  "version": "1.0.0",
   "description": "Pre-rendered emoji sprite sheets for Twemoji, Fluent UI Emoji, and Noto Emoji, with typed data and lookup helpers.",
   "type": "module",
   "license": "MIT",
