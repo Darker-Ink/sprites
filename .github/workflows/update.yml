@@ -61,7 +61,7 @@ jobs:
           bun scripts/update/run.ts "${args[@]}"
 
       - name: Summary
-        if: steps.update.outputs.changed == 'true'
+        if: steps.update.outputs.notes != ''
         env:
           NOTES: ${{ steps.update.outputs.notes }}
         run: cat "$NOTES" >> "$GITHUB_STEP_SUMMARY"
@@ -82,7 +82,10 @@ jobs:
           git add -A data sprites fallbacks lib README.md CHANGELOG.md package.json scripts/update/state.json
           git commit -q -m "$TITLE"
 
-          if [ "$BUMP" = "minor" ]; then
+          if [ "$BUMP" = "none" ]; then
+            # Only fallback files that aren't drawn on the sheets changed: nothing to release.
+            git push origin "HEAD:$DEFAULT_BRANCH"
+          elif [ "$BUMP" = "minor" ]; then
             branch="update/emoji-$VERSION"
             git push -f origin "HEAD:refs/heads/$branch"
             if ! gh pr view "$branch" >/dev/null 2>&1; then

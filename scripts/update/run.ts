@@ -97,7 +97,14 @@ const fbDir = path("fallbacks", "fluentui-emoji");
 const fromFont = new Set(state.fontFallbacks);
 // Font-made fallbacks Microsoft has since published in the repo: the repo wins.
 const superseded = [...fromFont].filter(stem => fluent.has(stem));
-const targets = drawnTiles(data)
+// Every emoji the repo lacks except flags and regional letters (Windows has no
+// art for those): drawn tiles plus the variants not laid out on the sheets
+// (mixed-skin-tone couples, skin-tone swatches). Hand-made files are left alone.
+const drawn = new Set(drawnTiles(data).map(t => t.key));
+const seen = new Set<string>();
+const targets = data.emojis
+  .map(emoji => ({ emoji, key: stemOf(emoji) }))
+  .filter(({ key }) => !seen.has(key) && seen.add(key))
   .filter(({ emoji, key }) => !isFlag(emoji) && !isStandaloneRegionalIndicator(emoji) && !fluent.has(key))
   .filter(({ key }) => fromFont.has(key) || !existsSync(join(fbDir, `${key}.svg`)));
 
@@ -125,7 +132,8 @@ if (!opts["skip-font"]) {
   }
 }
 
-const fontChanged: string[] = [];
+const fontChanged: string[] = []; // drawn on the sheets: worth a release
+const fontChangedOther: string[] = []; // not drawn: committed without a release
 const fontMade = new Set([...fromFont].filter(s => !superseded.includes(s)));
 if (font && targets.length) {
   const out = join(cache, "font-svgs");
@@ -142,23 +150,44 @@ if (font && targets.length) {
     const after = await readFile(made);
     fontMade.add(key);
     if (before && before.equals(after)) continue;
-    fontChanged.push(emoji.surrogates);
+    (drawn.has(key) ? fontChanged : fontChangedOther).push(emoji.surrogates);
     if (!dry) await copyFile(made, dest);
   }
 }
-log(`  Fluent UI fallbacks: ${fontChanged.length} new/updated from the font, ${superseded.length} now in the repo`);
+log(`  Fluent UI fallbacks: ${fontChanged.length} drawn + ${fontChangedOther.length} other new/updated from the font, ${superseded.length} now in the repo`);
 
 // ---- anything to do? ---------------------------------------------------------------
 const vendorChanged = vchanges.filter(v => v.changed.length);
 const newEmoji = fresh.added.length + fresh.converted.length > 0;
-const detected = vendorChanged.length > 0 || newEmoji || fontChanged.length > 0 || superseded.length > 0;
+// Drawn tiles that Microsoft has since published show up as vendor changes.
+const detected = vendorChanged.length > 0 || newEmoji || fontChanged.length > 0;
+const housekeeping = fontChangedOther.length > 0 || superseded.length > 0;
 const changed = detected || !!opts.force;
+const fontUsed = !!font && fontChanged.length + fontChangedOther.length > 0;
+const newState = () => json({
+  emojiStandard: compareVersions(fresh.standard, state.emojiStandard) > 0 && fresh.waiting.length === 0
+    ? fresh.standard : state.emojiStandard,
+  font: fontUsed ? { version: font!.version, sha256: font!.sha256, source: font!.source } : state.font,
+  fontFallbacks: [...fontMade].sort(),
+}) + "\n";
 
 const output = async (vals: Record<string, string>) => {
   const file = process.env.GITHUB_OUTPUT;
   if (!file) return;
   for (const [k, v] of Object.entries(vals)) await appendFile(file, `${k}=${v}\n`);
 };
+
+if (!changed && housekeeping) {
+  // Only fallback files nothing draws: commit them, no release.
+  const title = `chore: refresh fluent ui fallbacks from segoe ui emoji ${font?.version ?? state.font.version}`;
+  log(`\n${title}: ${fontChangedOther.length} updated, ${superseded.length} removed (no release)`);
+  if (!dry) {
+    for (const stem of superseded) await rm(join(fbDir, `${stem}.svg`), { force: true });
+    await writeFile(path("scripts/update/state.json"), newState());
+  }
+  await output({ changed: "true", bump: "none", title });
+  process.exit(0);
+}
 
 if (!changed) {
   log("\nno changes");
@@ -191,6 +220,7 @@ if (fresh.converted.length) {
 const art = [
   ...vendorChanged.map(v => `- ${NAMES[v.provider]} (\`${v.pinned.slice(0, 7)}\` → \`${v.head.slice(0, 7)}\`): ${list(v.changed)}`),
   ...(fontChanged.length ? [`- Fluent UI, from Segoe UI Emoji ${font!.version} (${font!.source}): ${list(fontChanged)}`] : []),
+  ...(fontChangedOther.length ? [`- Fluent UI fallbacks not drawn on the sheets, from the same font: ${fontChangedOther.length} updated`] : []),
   ...(superseded.length ? [`- Fluent UI: ${superseded.length} emoji now use Microsoft's published art instead of the Windows font`] : []),
 ];
 if (art.length) notes.push("### Art updates", "", ...art, "");
@@ -218,12 +248,7 @@ if (dry) {
 await writeFile(path("data/emojis.json"), json(data));
 await writeFile(path("data/secondary.json"), json(secondary));
 for (const stem of superseded) await rm(join(fbDir, `${stem}.svg`), { force: true });
-await writeFile(path("scripts/update/state.json"), json({
-  emojiStandard: compareVersions(fresh.standard, state.emojiStandard) > 0 && fresh.waiting.length === 0
-    ? fresh.standard : state.emojiStandard,
-  font: font && fontChanged.length ? { version: font.version, sha256: font.sha256, source: font.source } : state.font,
-  fontFallbacks: [...fontMade].sort(),
-}) + "\n");
+await writeFile(path("scripts/update/state.json"), newState());
 
 await fitLayout(data);
 await pinVendors(vendors);
